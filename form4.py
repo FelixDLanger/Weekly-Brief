@@ -29,6 +29,16 @@ Design rules:
     index day is processed once. A rerun the same day adds nothing.
   - Form 4/A amendments are skipped (they restate earlier filings), and
     joint filers count as one insider: the first reporting owner listed.
+  - v1.2 checks every purchase it records: the footnotes the transaction
+    points to and the filing's remarks are read for distributions, gifts,
+    private placements, purchases from the issuer, offerings and plan
+    purchases (ESPP, 401(k), dividend reinvestment); a security title that
+    is not common stock is flagged; the same trade filed again (same day,
+    shares and price, another filing) is flagged. Flags never drop a row:
+    every buy stays in the totals, and new columns give the clean view.
+  - v1.2 optional private watch list: WATCH_LIST (a GitHub Secret, one
+    ticker or company name per line). Matching clusters get watch = yes.
+    The list is never stored in the repo or printed; only a match shows.
 """
 
 import argparse
@@ -69,13 +79,40 @@ PURCHASE_FIELDS = [
     "accession", "line", "filed", "issuer_cik", "issuer_name", "ticker",
     "owner_cik", "owner_name", "role", "txn_date", "shares", "price",
     "value", "direct",
+    # v1.2, appended at the end so older files and readers keep working
+    "security", "flags",
 ]
 CLUSTER_FIELDS = [
     "issuer_cik", "issuer_name", "ticker", "insiders", "purchases",
     "shares", "value", "first_buy", "last_buy", "roles", "market_cap",
     "last_results", "last_results_form",
+    # v1.2, appended at the end
+    "clean_insiders", "flagged_buys", "unchecked_buys", "flags", "watch",
 ]
 RESULTS_FORMS = ("10-Q", "10-K", "20-F", "40-F")
+
+# v1.2: what a footnote or remark can say that makes a code-P "purchase" not
+# an open-market buy. Output order follows this list.
+FLAG_PATTERNS = [
+    ("distribution", r"\bdistribut(?:ion|ions|ed)\b|\bin[- ]kind\b|\bpro[- ]rata\b"),
+    ("gift or transfer", r"\bgift(?:s|ed)?\b|\btransfer(?:red)? (?:from|by)\b"
+                         r"|\bprivate(?:ly)? (?:transfer|transaction|sale)\b"),
+    ("private placement", r"\bprivate(?:ly)?[- ](?:placement|negotiated|offering)\b"
+                          r"|\bsubscription agreement\b|\bsecurities purchase agreement\b"),
+    ("from the issuer", r"\b(?:directly )?from the (?:issuer|company)\b"),
+    ("offering", r"\binitial public offering\b|\bIPO\b|\bdirected share program\b"
+                 r"|\b(?:public|underwritten|registered direct|rights|follow-on|secondary) offering\b"),
+    ("plan purchase", r"\bemployee stock purchase plan\b|\bESPP\b|\b401\(k\)"
+                      r"|\bdividend reinvestment\b|\bDRIP\b|\bdeferred compensation\b"),
+]
+_FLAG_RES = [(label, re.compile(rx, re.I)) for label, rx in FLAG_PATTERNS]
+# A title without "common" or "ordinary" that names one of these is not common stock.
+NOT_COMMON = re.compile(r"\bpreferred\b|\bpfd\b|\bnotes?\b|\bdebentures?\b|\bwarrants?\b"
+                        r"|\bunits?\b|\brights?\b", re.I)
+REPEAT_FLAG = "possible repeat report"
+NAME_SUFFIXES = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd",
+                 "limited", "plc", "llc", "lp", "sa", "ag", "nv", "se", "holdings",
+                 "holding", "group", "the"}
 
 
 class SecRefused(RuntimeError):
@@ -233,6 +270,21 @@ def _num(text):
         return None
 
 
+def classify(texts, security):
+    """v1.2: flag categories for one purchase, in FLAG_PATTERNS order, or
+    "none" when nothing is found (checked and clean)."""
+    blob = " ".join(t for t in texts if t)
+    cats = [label for label, rx in _FLAG_RES if rx.search(blob)]
+    title = security or ""
+    if title and not re.search(r"common|ordinary", title, re.I) and NOT_COMMON.search(title):
+        cats.append("not common stock")
+    return "; ".join(cats) if cats else "none"
+
+
+def _text(node):
+    return " ".join("".join(node.itertext()).split()) if node is not None else ""
+
+
 def parse_form4(text, accession, filed):
     """Code-P open-market purchases in one Form 4 submission (.txt with an
     embedded <XML> ownership document). Returns a list of purchase rows."""
@@ -272,6 +324,12 @@ def parse_form4(text, accession, filed):
     table = root.find("nonDerivativeTable")
     if table is None:
         return rows
+    notes = {}                                    # v1.2: footnote id -> text
+    fns = root.find("footnotes")
+    if fns is not None:
+        for fn in fns.findall("footnote"):
+            notes[fn.get("id")] = _text(fn)
+    remarks = _text(root.find("remarks"))
     for i, t in enumerate(table.findall("nonDerivativeTransaction"), start=1):
         if _val(t, "transactionCoding/transactionCode") != "P":
             continue
@@ -281,11 +339,15 @@ def parse_form4(text, accession, filed):
         price = _num(_val(t, "transactionAmounts/transactionPricePerShare"))
         if not shares or not price:
             continue                              # no price = not a market trade
+        refs = dict.fromkeys(f.get("id") for f in t.iter("footnoteId"))
+        security = _val(t, "securityTitle")
         rows.append({**base, "line": i,
                      "txn_date": _val(t, "transactionDate")[:10],
                      "shares": shares, "price": price,
                      "value": round(shares * price, 2),
-                     "direct": _val(t, "ownershipNature/directOrIndirectOwnership")})
+                     "direct": _val(t, "ownershipNature/directOrIndirectOwnership"),
+                     "security": security,
+                     "flags": classify([notes.get(x, "") for x in refs] + [remarks], security)})
     return rows
 
 
@@ -341,6 +403,39 @@ def _f(v):
         return 0.0
 
 
+def _row_flags(r):
+    f = (r.get("flags") or "").strip()
+    return [] if f in ("", "none") else [x.strip() for x in f.split(";") if x.strip()]
+
+
+def check_rows(rows):
+    """v1.2: the clean view of one issuer's buys in the window. A buy is
+    flagged if its own checks found something, or if the same trade (day,
+    shares, price) already came in another filing. Buys recorded before
+    v1.2 (flags blank) were never checked: counted, not judged."""
+    seen, repeats = {}, set()
+    for r in sorted(rows, key=lambda r: (r.get("filed") or "", r["accession"], int(r["line"]))):
+        k = (r["txn_date"], round(_f(r["shares"]), 4), round(_f(r["price"]), 6))
+        if k in seen and seen[k] != r["accession"]:
+            repeats.add((r["accession"], str(r["line"])))
+        else:
+            seen.setdefault(k, r["accession"])
+    cats, flagged, clean = [], 0, set()
+    for r in rows:
+        own = _row_flags(r)
+        rep = (r["accession"], str(r["line"])) in repeats
+        for x in own + ([REPEAT_FLAG] if rep else []):
+            if x not in cats:
+                cats.append(x)
+        if own or rep:
+            flagged += 1
+        else:
+            clean.add(r["owner_cik"])
+    return {"clean_insiders": len(clean), "flagged_buys": flagged,
+            "unchecked_buys": sum(1 for r in rows if not (r.get("flags") or "").strip()),
+            "flags": "; ".join(cats), "watch": ""}
+
+
 def find_clusters(purchases, as_of, days=WINDOW_DAYS, min_insiders=MIN_INSIDERS):
     start = (as_of - timedelta(days=days - 1)).isoformat()
     end = as_of.isoformat()
@@ -367,9 +462,43 @@ def find_clusters(purchases, as_of, days=WINDOW_DAYS, min_insiders=MIN_INSIDERS)
             "last_buy": max(r["txn_date"] for r in rows),
             "roles": " / ".join(roles),
             "market_cap": "", "last_results": "", "last_results_form": "",
+            **check_rows(rows),
         })
     out.sort(key=lambda c: (-c["insiders"], -c["value"]))
     return out
+
+
+def norm_name(s):
+    words = re.findall(r"[a-z0-9]+", (s or "").lower().replace("&", " and "))
+    return " ".join(w for w in words if w not in NAME_SUFFIXES)
+
+
+def load_watch_list(raw):
+    """v1.2: the private watch list from the WATCH_LIST secret: one ticker or
+    company name per line (commas and semicolons also separate). Returns
+    (tickers, names). Never printed, never written."""
+    tickers, names = set(), set()
+    for e in re.split(r"[\n,;]+", raw or ""):
+        e = e.strip()
+        if not e:
+            continue
+        if re.fullmatch(r"[A-Za-z][A-Za-z0-9.\-]{0,6}", e):
+            tickers.add(e.upper())
+        n = norm_name(e)
+        if n:
+            names.add(n)
+    return tickers, names
+
+
+def mark_watch(clusters, watch):
+    """Exact ticker or exact normalized name: "Acme Corp" matches "ACME, INC.",
+    not "Acme Industries"."""
+    tickers, names = watch
+    for c in clusters:
+        hit = ((c.get("ticker") or "").upper() in tickers
+               or norm_name(c.get("issuer_name")) in names)
+        c["watch"] = "yes" if hit else ""
+    return clusters
 
 
 def enrich(cluster, sec, http=None):
@@ -431,6 +560,34 @@ def _cell(v):
     return str(v).replace("|", "/").replace("\n", " ").strip()
 
 
+def render_checks(clusters):
+    """v1.2: one line on all clusters, plus a table of the clusters whose buys
+    carry a flag or whose issuer is on the private watch list."""
+    if not clusters or "flags" not in clusters[0]:
+        return []
+    n = len(clusters)
+    n_flag = sum(1 for c in clusters if c.get("flags"))
+    n_watch = sum(1 for c in clusters if c.get("watch"))
+    n_old = sum(1 for c in clusters if _f(c.get("unchecked_buys")))
+    line = (f"**Checks (v1.2):** {n} cluster{'' if n == 1 else 's'}; {n_flag} with flagged buys; "
+            f"{n_watch} on the private watch list")
+    if n_old:
+        line += f"; {n_old} with buys recorded before v1.2 (not checked)"
+    out = [line + ".", ""]
+    rows = [c for c in clusters if c.get("flags") or c.get("watch")]
+    if rows:
+        out += ["| Issuer | Clean insiders | Flagged buys | Flags | Watch list |",
+                "|---|---|---|---|---|"]
+        for c in rows:
+            name = f"{c['issuer_name']} ({c['ticker']})" if c["ticker"] else c["issuer_name"]
+            cells = [name, f"{c['clean_insiders']} of {c['insiders']}",
+                     f"{c['flagged_buys']} of {c['purchases']}",
+                     c.get("flags") or "-", "yes" if c.get("watch") else "-"]
+            out.append("| " + " | ".join(_cell(x) for x in cells) + " |")
+        out.append("")
+    return out
+
+
 def render_block(clusters, as_of, days=WINDOW_DAYS, scanned=None, stopped=None):
     start = as_of - timedelta(days=days - 1)
     out = [
@@ -454,6 +611,7 @@ def render_block(clusters, as_of, days=WINDOW_DAYS, scanned=None, stopped=None):
                      _money(c["market_cap"]), res, c["roles"]]
             out.append("| " + " | ".join(_cell(x) for x in cells) + " |")
         out.append("")
+        out += render_checks(clusters)
     note = f"{scanned} Form 4 filings read this run. " if scanned is not None else ""
     if stopped:
         out.append(f"*Catching up: {stopped}. Filings are complete through "
@@ -550,6 +708,7 @@ def main(argv=None):
             clusters.append(enrich(c, sec))
         except SecThrottled:
             clusters.append(c)           # blank market cap beats a lost run
+    clusters = mark_watch(clusters, load_watch_list(os.environ.get("WATCH_LIST", "")))
     block = render_block(clusters, as_of, scanned=scanned, stopped=stopped)
     print(f"{scanned} filings read, {len(added)} new purchases, "
           f"{len(clusters)} clusters, {sec.calls} SEC requests.")
@@ -568,14 +727,17 @@ def main(argv=None):
 # Self-test - offline
 # ---------------------------------------------------------------------------
 def _form4_xml(issuer_cik, ticker, owner_cik, owner, txns, doc="4", director=True,
-               officer_title="", ten=False, ns=False):
+               officer_title="", ten=False, ns=False, footnotes=None, remarks="",
+               security="Common Stock"):
     rows = ""
-    for code, ad, shares, price, d in txns:
+    for t in txns:
+        code, ad, shares, price, d = t[:5]
+        refs = "".join(f'<footnoteId id="{x}"/>' for x in (t[5] if len(t) > 5 else ()))
         rows += f"""
     <nonDerivativeTransaction>
-      <securityTitle><value>Common Stock</value></securityTitle>
+      <securityTitle><value>{security}</value></securityTitle>
       <transactionDate><value>{d}</value></transactionDate>
-      <transactionCoding><transactionFormType>4</transactionFormType><transactionCode>{code}</transactionCode></transactionCoding>
+      <transactionCoding><transactionFormType>4</transactionFormType><transactionCode>{code}</transactionCode>{refs}</transactionCoding>
       <transactionAmounts>
         <transactionShares><value>{shares}</value></transactionShares>
         <transactionPricePerShare><value>{price}</value><footnoteId id="F1"/></transactionPricePerShare>
@@ -584,6 +746,12 @@ def _form4_xml(issuer_cik, ticker, owner_cik, owner, txns, doc="4", director=Tru
       <ownershipNature><directOrIndirectOwnership><value>D</value></directOrIndirectOwnership></ownershipNature>
     </nonDerivativeTransaction>"""
     xmlns = ' xmlns="http://www.sec.gov/edgar/ownership"' if ns else ""
+    extra = ""
+    if footnotes:
+        extra += "<footnotes>" + "".join(f'<footnote id="{k}">{v}</footnote>'
+                                         for k, v in footnotes.items()) + "</footnotes>"
+    if remarks:
+        extra += f"<remarks>{remarks}</remarks>"
     return f"""<SEC-DOCUMENT>
 <DOCUMENT><TYPE>4<TEXT>
 <XML>
@@ -602,6 +770,7 @@ def _form4_xml(issuer_cik, ticker, owner_cik, owner, txns, doc="4", director=Tru
   <nonDerivativeTable>{rows}
   </nonDerivativeTable>
   <derivativeTable><derivativeTransaction><transactionCoding><transactionCode>P</transactionCode></transactionCoding></derivativeTransaction></derivativeTable>
+  {extra}
 </ownershipDocument>
 </XML>
 </TEXT></DOCUMENT></SEC-DOCUMENT>"""
@@ -901,6 +1070,95 @@ def selftest():
     check("no request ever left without the secret User-Agent",
           all(h.get("User-Agent") == "Test Bot test@example.com"
               for h in http.seen_headers if h is not YAHOO_UA))
+
+    print("Self-test: v1.2 checks and the watch list")
+    fn = {"F1": "The price reported is a weighted average price. These shares were purchased in "
+                "multiple transactions at prices ranging from $4.40 to $4.60, inclusive.",
+          "F2": "Shares purchased directly from the Issuer in a private placement.",
+          "F3": "Represents a pro rata distribution from the Family Trust to its beneficiaries.",
+          "F4": "Shares acquired under the Issuer's Employee Stock Purchase Plan."}
+    d12 = _form4_xml("888", "FLAG", "8001", "Flag Fay", [
+        ("P", "A", "100", "4.50", "2026-10-28"),
+        ("P", "A", "200", "4.00", "2026-10-28", ["F2"]),
+        ("P", "A", "300", "4.10", "2026-10-28", ["F3"]),
+        ("P", "A", "50", "4.20", "2026-10-28", ["F4"])], footnotes=fn)
+    r12 = parse_form4(d12, "0000888-26-000001", "2026-10-29")
+    check("v1.2: a weighted-average-price footnote is a clean open-market buy",
+          len(r12) == 4 and r12[0]["flags"] == "none" and r12[0]["security"] == "Common Stock")
+    check("v1.2: a purchase from the issuer in a private placement is flagged",
+          r12[1]["flags"] == "private placement; from the issuer")
+    check("v1.2: a trust distribution is flagged; a footnote counts only where referenced",
+          r12[2]["flags"] == "distribution" and "distribution" not in r12[1]["flags"])
+    check("v1.2: an ESPP purchase booked as code P is flagged",
+          r12[3]["flags"] == "plan purchase")
+    dpref = _form4_xml("889", "PRF", "8002", "Pref Pat", [("P", "A", "10", "25.00", "2026-10-28")],
+                       security="8.25% Series E Preferred Stock")
+    dunit = _form4_xml("890", "MLP", "8003", "Unit Uma", [("P", "A", "10", "20.00", "2026-10-28")],
+                       security="Common Units")
+    check("v1.2: preferred stock is flagged, an MLP's common units are not",
+          parse_form4(dpref, "a", "2026-10-29")[0]["flags"] == "not common stock"
+          and parse_form4(dunit, "b", "2026-10-29")[0]["flags"] == "none")
+    dipo = _form4_xml("891", "NEWC", "8004", "Ipo Ian", [("P", "A", "1000", "17.00", "2026-10-28")],
+                      remarks="Shares purchased in the Issuer's initial public offering.")
+    check("v1.2: the filing's remarks are read too (an IPO allocation)",
+          parse_form4(dipo, "c", "2026-10-29")[0]["flags"] == "offering")
+    base = {"filed": "2026-11-03", "issuer_cik": "900", "issuer_name": "Dup Co", "ticker": "DUPC",
+            "role": "Director", "direct": "D", "security": "Common Stock"}
+    rr = [dict(base, accession="A1", line="1", owner_cik="1", owner_name="One", txn_date="2026-11-02",
+               shares="22000", price="3.10", value="68200", flags="none"),
+          dict(base, accession="A2", line="1", owner_cik="2", owner_name="Two", txn_date="2026-11-02",
+               shares="22000.0", price="3.1", value="68200", flags="none", filed="2026-11-04"),
+          dict(base, accession="A3", line="1", owner_cik="3", owner_name="Three", txn_date="2026-11-03",
+               shares="5000", price="3.20", value="16000", flags="none"),
+          dict(base, accession="A4", line="1", owner_cik="4", owner_name="Four", txn_date="2026-11-03",
+               shares="300", price="2.72", value="816", flags="plan purchase"),
+          dict(base, accession="A5", line="1", owner_cik="5", owner_name="Five", txn_date="2026-11-04",
+               shares="1000", price="3.30", value="3300", flags="")]
+    cd = find_clusters(rr, date(2026, 11, 5))[0]
+    check("v1.2: the same trade filed again by a second filer is a possible repeat",
+          cd["flags"] == "possible repeat report; plan purchase" and cd["flagged_buys"] == 2)
+    check("v1.2: clean insiders leave out flagged and repeated buys, keep unchecked ones",
+          cd["insiders"] == 5 and cd["clean_insiders"] == 3 and cd["unchecked_buys"] == 1)
+    check("v1.2: flags never drop a buy from the cluster's totals",
+          cd["purchases"] == 5 and abs(cd["value"] - (68200 * 2 + 16000 + 816 + 3300)) < 0.01)
+    w = load_watch_list("DUPC\nNayax Ltd.;  acme corporation ,")
+    marked = mark_watch([{"ticker": "DUPC", "issuer_name": "Dup Co"},
+                         {"ticker": "NYAX", "issuer_name": "NAYAX LTD"},
+                         {"ticker": "ACMX", "issuer_name": "Acme Industries Inc"},
+                         {"ticker": "", "issuer_name": "ACME, INC."}], w)
+    check("v1.2: the watch list matches a ticker or an exact company name, not a partial one",
+          [c["watch"] for c in marked] == ["yes", "yes", "", "yes"])
+    check("v1.2: no watch list, no matches",
+          mark_watch([{"ticker": "DUPC", "issuer_name": "Dup Co"}], load_watch_list(""))[0]["watch"] == "")
+    cd["watch"] = "yes"
+    blk12 = render_block([cd], date(2026, 11, 5))
+    check("v1.2: the block lists a flagged cluster with its clean view",
+          "| Dup Co (DUPC) | 3 of 5 | 2 of 5 | possible repeat report; plan purchase | yes |" in blk12)
+    check("v1.2: the block counts flagged, watched and unchecked clusters",
+          "1 cluster; 1 with flagged buys; 1 on the private watch list; "
+          "1 with buys recorded before v1.2 (not checked)." in blk12)
+    blk_clean = render_block([c0], as_of)
+    check("v1.2: a clean cluster gets the checks line but no checks table",
+          "0 with flagged buys; 0 on the private watch list." in blk_clean
+          and "Clean insiders" not in blk_clean)
+    old_p = ["accession", "line", "filed", "issuer_cik", "issuer_name", "ticker", "owner_cik",
+             "owner_name", "role", "txn_date", "shares", "price", "value", "direct"]
+    old_c = ["issuer_cik", "issuer_name", "ticker", "insiders", "purchases", "shares", "value",
+             "first_buy", "last_buy", "roles", "market_cap", "last_results", "last_results_form"]
+    check("v1.2: new columns are appended at the end; the old ones keep their order",
+          PURCHASE_FIELDS[:14] == old_p and PURCHASE_FIELDS[14:] == ["security", "flags"]
+          and CLUSTER_FIELDS[:13] == old_c
+          and CLUSTER_FIELDS[13:] == ["clean_insiders", "flagged_buys", "unchecked_buys", "flags", "watch"])
+    with tempfile.TemporaryDirectory() as td:
+        pth = Path(td) / "insider-purchases.csv"
+        write_csv(pth, old_p, [rr[0]])                       # a v1.1 file
+        merged12, _ = merge_purchases(read_csv(pth), [dict(rr[2])])
+        write_csv(pth, PURCHASE_FIELDS, merged12)
+        back = read_csv(pth)
+        check("v1.2: a v1.1 file upgrades in place; old rows stay unchecked (blank flags)",
+              pth.read_text(encoding="utf-8").splitlines()[0].endswith(",security,flags")
+              and [b["accession"] for b in back] == ["A1", "A3"]
+              and back[0]["flags"] == "" and back[1]["flags"] == "none")
 
     print(f"\n{checks - len(problems)}/{checks} checks passed.")
     if problems:
