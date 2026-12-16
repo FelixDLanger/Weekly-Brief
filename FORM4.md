@@ -1,4 +1,4 @@
-# Form 4 cluster feed (v1.1)
+# Form 4 cluster feed (v1.2)
 
 A second weekly job next to the market series. It reads SEC's daily form index, opens every Form 4, keeps **open-market purchases (transaction code P)**, and flags issuers where **two or more insiders bought within 14 days**. Each cluster gets its market cap (price x shares outstanding) and the date of its last 10-Q/10-K/20-F/40-F.
 
@@ -17,7 +17,7 @@ SEC's fair-access policy requires automated requests to identify themselves. Add
 
 It lives only in the secret. It is never in the code, never printed, and the script stops before making any request if it is missing or has no e-mail address.
 
-Then: **Actions → Weekly insider clusters (Form 4) → Run workflow → tick dry run.** The Self-test step should print `45/45 checks passed`. The first real run reaches back 14 days.
+Then: **Actions → Weekly insider clusters (Form 4) → Run workflow → tick dry run.** The Self-test step should print `61/61 checks passed`. The first real run reaches back 14 days.
 
 ## Rules built in
 
@@ -32,8 +32,18 @@ Then: **Actions → Weekly insider clusters (Form 4) → Run workflow → tick d
 - Each filing is counted once. The daily index lists it under the issuer's and under every insider's folder, so filings are matched by accession number, not by path.
 - Blank beats wrong: market cap or results date stay blank if a source does not answer. Market cap is also blank for 20-F/40-F filers, whose US price is usually per ADR while the share count is ordinary shares.
 
+## v1.2: checks on every buy
+
+A code-P line is not always an open-market buy. v1.2 reads what each purchase points to and flags it, without dropping it from any total:
+
+- **Footnotes and remarks:** distributions (from a trust or fund, in kind, pro rata), gifts and private transfers, private placements and purchase agreements, purchases directly from the issuer, IPO and other offerings, and plan purchases (ESPP, 401(k), dividend reinvestment, deferred compensation). A footnote counts only for the transactions that reference it; the filing's remarks count for all of them.
+- **Security:** a title that is not common stock (preferred, notes, debentures, warrants, units, rights) is flagged. "Common Units" and "Ordinary Shares" count as common.
+- **Repeat reports:** the same trade (day, shares and price) arriving in a second filing is flagged as a possible repeat; the first filing keeps it. This catches one purchase reported by two filers, which would otherwise count as two insiders.
+- **New columns, all at the end:** `security` and `flags` in `insider-purchases.csv` (`none` = checked and clean; blank = recorded before v1.2, never checked); `clean_insiders`, `flagged_buys`, `unchecked_buys`, `flags` and `watch` in `insider-clusters.csv`. The block adds one checks line and a table of the clusters that carry a flag or a watch-list match.
+- **Optional private watch list:** add a repository secret `WATCH_LIST` with one ticker or company name per line (commas also work). A cluster whose ticker, or whose company name with legal suffixes removed, matches exactly gets `watch = yes`; "Acme Corp" matches "ACME, INC." but not "Acme Industries". The list is never stored in the repo or printed. A match does show in the public outputs, so build the list from public sources only. Without the secret the column stays blank.
+
 ```bash
-python form4.py --selftest   # 45 checks, offline
+python form4.py --selftest   # 61 checks, offline
 python form4.py --dry-run    # needs SEC_USER_AGENT; writes nothing
 ```
 

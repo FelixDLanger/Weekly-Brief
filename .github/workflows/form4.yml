@@ -44,6 +44,9 @@ jobs:
           # SEC fair access: "Name contact@email". Lives only in this secret,
           # never in the code. The script stops before any request without it.
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          # v1.2, optional: a private watch list, one ticker or company name
+          # per line. Never in the code, never printed; without it, blank.
+          WATCH_LIST: ${{ secrets.WATCH_LIST }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             python form4.py --dry-run
