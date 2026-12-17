@@ -43,6 +43,10 @@ Design rules:
     exists; a weekday passed this way is logged and named in the block. With
     nothing newer the walk stops there, however old the day is, and the next
     run asks again. Any early stop is named in the block too.
+  - v1.2.2: two scheduled starts, because SEC can publish Friday's index
+    after the first. Both use --if-new: a run with nothing to add (no new
+    index day, no new purchase, no stop the block does not name already)
+    leaves every file alone. A run started by hand always writes.
 """
 
 import argparse
@@ -717,15 +721,18 @@ def collect(sec, state, today, log=print, budget_s=None, clock=time.monotonic, s
     return new_rows, last_done, scanned, stopped
 
 
-def main(argv=None):
+def main(argv=None, sec=None, today=None):
+    """One run. sec and today are passed in by the self-test only."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--if-new", action="store_true",
+                    help="leave the files alone when this run has nothing to add")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args(argv)
     if args.selftest:
         return selftest()
-    sec = SecClient(os.environ.get("SEC_USER_AGENT"))
-    today = datetime.now(timezone.utc).date()
+    sec = sec or SecClient(os.environ.get("SEC_USER_AGENT"))
+    today = today or datetime.now(timezone.utc).date()
     state = read_state()
     budget_min = float(os.environ.get("FORM4_BUDGET_MIN") or 40)
     skipped = []
@@ -737,6 +744,12 @@ def main(argv=None):
         return 1
     existing = read_csv(PURCHASES)
     merged, added = merge_purchases(existing, new_rows)
+    on_record = BLOCK.read_text(encoding="utf-8") if BLOCK.exists() else ""
+    if (args.if_new and last_done == state.get("last_index_day") and not added
+            and (stopped is None or stopped in on_record)):
+        print(f"Nothing new since {last_done}" + (f" ({stopped})" if stopped else "")
+              + ". Files left as they are.")
+        return 0
     as_of = date.fromisoformat(last_done) if last_done else today
     clusters = []
     for c in find_clusters(merged, as_of):
@@ -862,6 +875,7 @@ def _index(day, entries):
 
 def selftest():
     global DATA, PURCHASES, CLUSTERS, BLOCK, STATE
+    import contextlib
     import tempfile
     checks, problems = 0, []
 
@@ -1242,6 +1256,61 @@ def selftest():
           "SEC has no index for 2026-12-07 yet. Filings are complete through 2026-12-04;" in late
           and "No SEC index for 2026-11-26, although" in gap and "No SEC index" not in late
           and "Catching up" not in gap)
+
+    print("Self-test: v1.2.2 the second Saturday start")
+    with tempfile.TemporaryDirectory() as td:
+        DATA = Path(td)
+        PURCHASES, CLUSTERS = DATA / "insider-purchases.csv", DATA / "insider-clusters.csv"
+        BLOCK, STATE = DATA / "insider-block.md", DATA / "form4-state.json"
+
+        def start(index_days, run_day, *flags, docs=None, entries=(), **kw):
+            """One whole run against an offline SEC: its log and its requests."""
+            h = (_Throttle if kw else _FakeHTTP)(
+                docs or {}, {d: _index(d, list(entries)) for d in index_days}, **kw)
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                main(list(flags), today=run_day,
+                     sec=SecClient("Test Bot test@example.com", http=h, sleep=lambda s: None))
+            return out.getvalue(), h.urls
+
+        def files():
+            return {p.name: p.read_bytes() for p in DATA.iterdir()}
+
+        STATE.write_text('{"last_index_day": "2026-12-16"}', encoding="utf-8")
+        start(["20261217"], date(2026, 12, 18), "--if-new")
+        check("v1.2.2: a first start before Friday's index exists keeps Thursday and says so",
+              read_state() == {"last_index_day": "2026-12-17"}
+              and "no index for 2026-12-18 yet" in BLOCK.read_text(encoding="utf-8"))
+        start(["20261217", "20261218"], date(2026, 12, 19), "--if-new")
+        check("v1.2.2: the second start then reads Friday, and the warning is gone",
+              read_state() == {"last_index_day": "2026-12-18"}
+              and "to 2026-12-18" in BLOCK.read_text(encoding="utf-8")
+              and "Catching up" not in BLOCK.read_text(encoding="utf-8"))
+        BLOCK.write_text("as the first start left it", encoding="utf-8")
+        kept = files()
+        out, urls = start(["20261218"], date(2026, 12, 19), "--if-new")
+        check("v1.2.2: with Friday already in, it asks SEC once and leaves every file alone",
+              files() == kept and len(urls) == 1 and "Nothing new since 2026-12-18. Files left" in out)
+        start(["20261218"], date(2026, 12, 19))
+        check("v1.2.2: a run started by hand always rebuilds the block",
+              "### Insider purchase clusters" in BLOCK.read_text(encoding="utf-8"))
+        start([], date(2026, 12, 26), "--if-new")
+        kept = files()
+        out, _ = start([], date(2026, 12, 26), "--if-new")
+        check("v1.2.2: an outage is written to the block once, then left as it is",
+              b"no index for 2026-12-21 yet" in kept["insider-block.md"] and files() == kept
+              and "(SEC has no index for 2026-12-21 yet)" in out)
+        part = {f"edgar/data/{n}/0000000{n}-26-000001.txt":
+                _form4_xml(str(n), f"T{n}", str(n + 50), f"Buyer {n}",
+                           [("P", "A", "10", "5.00", "2026-12-21")]) for n in (701, 702, 703)}
+        rows = [("4", f"T{p.split('/')[2]} INC", p.split("/")[2], p) for p in part]
+        seen = []
+        STATE.write_text('{"last_index_day": "2026-12-20"}', encoding="utf-8")
+        for after in (2, 3):              # the index, then one or two of three filings
+            start(["20261221"], date(2026, 12, 22), "--if-new", docs=part, entries=rows, after=after)
+            seen.append(len(read_csv(PURCHASES)))
+        check("v1.2.2: purchases found before a rate limit are saved, also the second time",
+              seen == [1, 2] and read_state() == {"last_index_day": "2026-12-20"})
 
     print(f"\n{checks - len(problems)}/{checks} checks passed.")
     if problems:

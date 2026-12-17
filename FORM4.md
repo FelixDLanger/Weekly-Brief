@@ -1,4 +1,4 @@
-# Form 4 cluster feed (v1.2.1)
+# Form 4 cluster feed (v1.2.2)
 
 A second weekly job next to the market series. It reads SEC's daily form index, opens every Form 4, keeps **open-market purchases (transaction code P)**, and flags issuers where **two or more insiders bought within 14 days**. Each cluster gets its market cap (price x shares outstanding) and the date of its last 10-Q/10-K/20-F/40-F.
 
@@ -17,10 +17,11 @@ SEC's fair-access policy requires automated requests to identify themselves. Add
 
 It lives only in the secret. It is never in the code, never printed, and the script stops before making any request if it is missing or has no e-mail address.
 
-Then: **Actions → Weekly insider clusters (Form 4) → Run workflow → tick dry run.** The Self-test step should print `68/68 checks passed`. The first real run reaches back 14 days.
+Then: **Actions → Weekly insider clusters (Form 4) → Run workflow → tick dry run.** The Self-test step should print `74/74 checks passed`. The first real run reaches back 14 days.
 
 ## Rules built in
 
+- **Two scheduled starts (v1.2.2):** Saturday 05:47 and 12:17 Bangkok time; GitHub often runs them hours late. SEC builds Friday's index from 22:00 New York time (10:00 Bangkok in winter, 09:00 in summer), so the first start can be too early for it. The second reads what is still missing. A scheduled start with nothing to add leaves every file alone; a run started by hand always rebuilds the block, for example after a change to the watch list.
 - At most 8 requests a second (SEC's limit is 10). Form 4 volume is roughly 1,000 a business day, so a weekly run reads about 5,000 filings in 10-15 minutes; the first run about twice that.
 - Code P with "acquired" only. Sales, option exercises (M), gifts at zero price and the derivative table are ignored.
 - 4/A amendments are skipped (they restate earlier filings). Joint filers count once: the first reporting owner listed.
@@ -44,8 +45,9 @@ A code-P line is not always an open-market buy. v1.2 reads what each purchase po
 - **Optional private watch list:** add a repository secret `WATCH_LIST` with one ticker or company name per line (commas also work). A cluster whose ticker, or whose company name with legal suffixes removed, matches exactly gets `watch = yes`; "Acme Corp" matches "ACME, INC." but not "Acme Industries". The list is never stored in the repo or printed. A match does show in the public outputs, so build the list from public sources only. Without the secret the column stays blank.
 
 ```bash
-python form4.py --selftest   # 68 checks, offline
+python form4.py --selftest   # 74 checks, offline
 python form4.py --dry-run    # needs SEC_USER_AGENT; writes nothing
+python form4.py --if-new     # the scheduled starts: writes only if there is something to add
 ```
 
 A cluster is a lead, not a signal. The terminal still applies its gates (filings, 10x arithmetic, V7) before anything is scored.
