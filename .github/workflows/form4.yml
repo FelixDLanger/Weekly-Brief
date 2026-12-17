@@ -6,6 +6,12 @@ on:
     # series. Both workflows share one concurrency group, so they never push
     # at the same time.
     - cron: "47 22 * * 5"
+    # Second start, Saturday 12:17 Bangkok = Saturday 05:17 UTC (v1.2.2). SEC
+    # builds Friday's index from 22:00 New York time, which is 10:00 Bangkok
+    # in winter and 09:00 in summer, so the first start can be too early for
+    # it. This one reads what is still missing; if nothing is, it changes
+    # nothing. It also steps in when GitHub drops the first start.
+    - cron: "17 5 * * 6"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,6 +34,9 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          # The branch as it is now, not as it was when this run was queued: a
+          # start that waited for the other one has to see its saved day.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -50,6 +59,8 @@ jobs:
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             python form4.py --dry-run
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            python form4.py --if-new
           else
             python form4.py
           fi
