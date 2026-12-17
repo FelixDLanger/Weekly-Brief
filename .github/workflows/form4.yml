@@ -59,7 +59,7 @@ jobs:
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             python form4.py --dry-run
-          elif [ "${{ github.event_name }}" = "schedule" ]; then
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python form4.py --if-new
           else
             python form4.py
