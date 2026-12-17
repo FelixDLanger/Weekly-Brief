@@ -1,39 +1,19 @@
-issuer_cik,issuer_name,ticker,insiders,purchases,shares,value,first_buy,last_buy,roles,market_cap,last_results,last_results_form
-1309402,Green Plains Inc.,GPRE,6,6,38563.0,452613.22,2026-12-02,2026-12-02,Director / Director; Officer (President and CEO) / Officer (Chief Financial Officer) / Officer (SVP Trading and Commercial Ops),853083415,2026-11-06,10-Q
-1842556,EON Resources Inc.,EONR,6,8,512871.0,115894.48,2026-11-27,2026-11-30,Director / Director; Officer (Chief Executive Officer) / Director; Officer (Chief Financial Officer) / Officer (VP of Finance and Admin),12390631,2026-11-23,10-Q
-1742952,John Hancock GA Mortgage Trust,N/A,4,4,835417.79,14999926.49,2026-11-30,2026-11-30,10% owner,,,
-1574085,Braemar Hotels & Resorts Inc.,BHR,4,10,156294.0,470263.34,2026-11-27,2026-12-03,Director / Director; Officer (President and CEO) / Officer (CFO and CAO) / Officer (Chief Legal Officer),118815220,2026-11-05,10-Q
-1127371,Community West Bancshares,CWBC,4,7,13750.0,326236.25,2026-11-30,2026-12-03,Director / Officer (EXECUTIVE VICE PRESIDENT),600839881,2026-11-06,10-Q
-1132651,AMES NATIONAL CORP,ATLO,4,4,795.0,25899.95,2026-11-30,2026-12-01,Director / Other,257922246,2026-11-06,10-Q
-1533615,Chiron Real Estate Inc.,XRN,3,5,44125.0,1434521.55,2026-12-02,2026-12-04,Director / Director; Officer (CEO and President) / Officer (Chief Investment Officer),464826106,2026-11-06,10-Q
-1411690,"Bionano Genomics, Inc.",BNGO,3,3,172214.0,149998.39,2026-12-01,2026-12-01,Director; Officer (Interim Chief Executive) / Officer (Chief Accounting Officer) / Officer (Chief Scientific Officer),13793154,2026-11-10,10-Q
-1779128,"Strata Critical Medical, Inc.",SRTA,3,3,31129.0,148547.04,2026-11-27,2026-11-30,Director / Director; Officer (Co-CEO and CFO) / Director; Officer (Co-CEO and General Counsel),428735314,2026-11-03,10-Q
-1533998,DarioHealth Corp.,DRIO,3,4,11785.0,20955.22,2026-11-27,2026-12-02,Director / Director; Officer (Chief Executive Officer),20316640,2026-11-12,10-Q
-1627282,CaliberCos Inc.,CWD,3,4,56398.0,18244.08,2026-11-27,2026-12-01,Director,3098733,2026-11-13,10-Q
-1742951,John Hancock GA Senior Loan Trust,N/A,2,2,3700424.94,59998690.04,2026-11-30,2026-11-30,10% owner,,,
-1791942,JBS N.V.,JBS,2,2,768600.0,9492210.0,2026-12-01,2026-12-01,Director,,2026-11-09,10-Q
-1755953,American Bitcoin Corp.,ABTC,2,2,720000.0,4307674.5,2026-12-02,2026-12-02,Director,358534418,2026-11-04,10-Q
-1288847,"Five9, Inc.",FIVN,2,2,72957.0,1783772.41,2026-11-27,2026-12-02,Director / Officer (Chief Executive Officer),1853895257,2026-11-05,10-Q
-1144879,Applied Digital Corp.,APLD,2,2,95000.0,1244050.0,2026-11-27,2026-11-30,Director / Officer (President),3224958848,2026-10-07,10-Q
-1782170,"Remitly Global, Inc.",RELY,2,2,54384.0,1188955.2,2026-11-30,2026-12-03,Director / Director; Officer (Chief Executive Officer),5423078524,2026-11-04,10-Q
-2048951,Teamshares Inc,TMS,2,5,150516.0,639133.52,2026-11-27,2026-11-30,Director / Officer (Chief Technology Officer),249394713,2026-11-16,10-Q
-1332349,Brookdale Senior Living Inc.,BKD,2,2,60500.0,556310.0,2026-12-01,2026-12-01,Director / Director; Officer (Chief Executive Officer),2385981058,2026-11-06,10-Q
-102037,UNIVERSAL CORP /VA/,UVV,2,4,16114.0,531483.21,2026-11-27,2026-11-30,"Director; Officer (Chairman, President & CEO) / Officer (See Remarks)",844526997,2026-11-04,10-Q
-1425287,Workhorse Group Inc.,WKHS,2,14,186240.0,491249.25,2026-11-27,2026-12-01,10% owner / Director,25572889,2026-11-16,10-Q
-2084261,"URSB Bancorp, Inc.",URSB,2,2,22855.0,341049.17,2026-12-02,2026-12-02,Director; Officer (President & CEO); Other / Officer (CFO & Treasurer),32681250,2026-11-13,10-Q
-1803696,Adeia Inc.,ADEA,2,2,16100.0,260971.0,2026-12-01,2026-12-02,Director,1781332435,2026-11-04,10-Q
-40417,GENERAL AMERICAN INVESTORS CO INC,GAM,2,2,10079.0,221727.73,2026-12-01,2026-12-01,Officer (Senior Vice-President) / Other,,,
-1829311,"BITMINE IMMERSION TECHNOLOGIES, INC.",BMNR,2,2,13961.0,198766.77,2026-12-01,2026-12-02,Director / Director; Officer (Executive Chairman),7085161048,2026-11-10,10-K
-1625414,Baozun Inc.,BZUN,2,6,64800.0,186404.5,2026-11-27,2026-12-03,Director; Officer (Chief Executive Officer) / Director; Officer (Chief Strategy Officer),,2026-04-23,20-F
-1892492,Eightco Holdings Inc.,ORBS,2,2,228571.0,130346.9,2026-12-01,2026-12-02,Director / Director; Officer (CEO),186084571,2026-11-13,10-Q
-1708035,Ecovyst Inc.,ECVT,2,2,11080.0,110088.96,2026-12-02,2026-12-02,Director,1009036880,2026-11-05,10-Q
-1584831,OXBRIDGE RE HOLDINGS Ltd,OXBR,2,2,179250.0,91594.97,2026-12-02,2026-12-02,"Director; Officer (CEO, President) / Director; Officer (CFO & Secretary)",4956218,2026-11-09,10-Q
-1901037,Stellus Private Credit BDC,NONE,2,2,5728.0,83113.28,2026-11-30,2026-11-30,"Officer (CEO and President); Other / Officer (CFO, CCO and Secretary)",,2026-11-16,10-Q
-1662972,"Blackstone Real Estate Income Trust, Inc.",NONE,2,2,4885.16,71313.99,2026-12-01,2026-12-01,Officer (CFO and Treasurer) / Officer (Head of Asset Management),,2026-11-06,10-Q
-1325670,Primis Financial Corp.,FRST,2,6,3000.0,41105.0,2026-12-01,2026-12-04,Director,320652001,2026-11-09,10-Q
-838875,WILLAMETTE VALLEY VINEYARDS INC,WVVI,2,4,21312.0,34238.7,2026-11-27,2026-12-02,Director / Director; Officer (President),9909263,2026-11-12,10-Q
-1606242,Virtuix Holdings Inc.,VTIX,2,2,35000.0,16141.5,2026-12-01,2026-12-04,Director; Officer (Chief Executive Officer) / Officer (Chief Financial Officer),,2026-11-16,10-Q
-1588014,"ADM ENDEAVORS, INC.",ADMQ,2,2,417000.0,12862.0,2026-11-30,2026-12-01,Director; Officer (CEO) / Officer (CFO),5756081,2026-11-13,10-Q
-2009312,Powerus Corp,PUSA,2,2,8000.0,12305.0,2026-12-01,2026-12-02,Director; Officer (CHIEF EXECUTIVE OFFICER); 10% owner / Director; Officer (PRESIDENT); 10% owner,317759947,2026-11-16,10-Q
-1072627,KINGSWAY Corp,KWY,2,2,473.0,4058.34,2026-11-30,2026-11-30,Director; Officer (President and CEO) / Officer (CFO & EVP),237812820,2026-11-05,10-Q
-1069533,RGC RESOURCES INC,RGCO,2,2,20.33,449.99,2026-12-01,2026-12-01,"Officer (Senior VP and Secretary) / Officer (VP, Human Resources)",264877617,2026-12-02,10-K
+issuer_cik,issuer_name,ticker,insiders,purchases,shares,value,first_buy,last_buy,roles,market_cap,last_results,last_results_form,clean_insiders,flagged_buys,unchecked_buys,flags,watch
+948320,"LifeMD, Inc.",LFMD,4,4,99031.0,147503.87,2026-12-14,2026-12-15,Director / Director; Officer (Chairman and CEO) / Officer (Chief Financial Officer),80717508,2026-11-12,10-Q,4,0,0,,
+1533615,Chiron Real Estate Inc.,XRN,3,3,10156.0,333841.61,2026-12-03,2026-12-14,Director / Officer (Chief Investment Officer),499267482,2026-11-06,10-Q,3,0,2,,
+862831,FINANCIAL INSTITUTIONS INC,FISI,3,5,3500.0,123573.6,2026-12-03,2026-12-16,Director / Officer (President & CEO),672508080,2026-11-09,10-Q,3,0,3,,
+723603,CULP INC,CULP,3,3,10661.0,38841.97,2026-12-14,2026-12-15,Director / Director; Officer (President & CEO) / Officer (Chief Financial Officer),48393348,2026-12-11,10-Q,2,1,0,plan purchase,
+711669,COLONY BANKCORP INC,CBAN,3,4,1373.0,22913.1,2026-12-16,2026-12-16,Officer (CFO) / Officer (CHIEF BANKING OFFICER) / Officer (Executive VP),459673734,2026-11-06,10-Q,3,0,0,,
+714395,"GERMAN AMERICAN BANCORP, INC.",GABC,3,3,84.9,3600.0,2026-12-15,2026-12-15,Director,1565537932,2026-11-06,10-Q,0,3,0,plan purchase; possible repeat report,
+90168,SIFCO INDUSTRIES INC,SIF,2,4,228724.0,4212742.3,2026-12-15,2026-12-16,10% owner / Other,113351081,2026-12-09,10-K,1,2,0,possible repeat report,
+1539638,"Triumph Financial, Inc.",TFIN,2,2,16400.0,797038.0,2026-12-14,2026-12-15,Director,1187463756,2026-10-21,10-Q,2,0,0,,
+75288,OXFORD INDUSTRIES INC,OXM,2,3,13150.0,327896.0,2026-12-11,2026-12-15,Director; Officer (CEO and President) / Officer (EVP),344150374,2026-12-10,10-Q,2,0,0,,
+1538849,CrossAmerica Partners LP,CAPL,2,3,19448.0,305578.08,2026-12-15,2026-12-16,Director / Director; 10% owner,640928951,2026-11-04,10-Q,2,0,0,,
+1520006,Matador Resources Co,MTDR,2,3,4925.0,208720.25,2026-12-14,2026-12-15,Director / Director; Officer (Chairman and CEO),5203593897,2026-11-06,10-Q,2,0,0,,
+1979330,"NB Bancorp, Inc.",NBBK,2,2,5765.0,118593.92,2026-12-03,2026-12-16,Director; Officer (President & CEO); Other / Officer (SEVP and COO),857527849,2026-11-04,10-Q,2,0,1,,
+785557,DLH Holdings Corp.,DLHC,2,3,59000.0,98550.0,2026-12-14,2026-12-15,Director; Officer (CEO and President) / Officer (Chief Financial Officer),21767967,2026-12-09,10-K,2,0,0,,
+1266585,NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND,NMZ,2,2,6500.0,54470.0,2026-12-14,2026-12-14,Officer (Chief Administrative Officer) / Officer (Vice President),,,,0,2,0,distribution; offering,
+13156,"Galaxy Gaming, Inc.",GLXZ,2,6,17800.0,30688.31,2026-12-03,2026-12-14,Director,47048123,2026-11-09,10-Q,2,0,3,,
+1901637,"USCB FINANCIAL HOLDINGS, INC.",USCB,2,2,1343.0,22500.08,2026-12-14,2026-12-16,Director / Director; 10% owner,309990084,2026-11-06,10-Q,2,0,0,,
+1325670,Primis Financial Corp.,FRST,2,3,1500.0,20290.0,2026-12-03,2026-12-04,Director,308748446,2026-11-09,10-Q,2,0,3,,
+752642,"UMH PROPERTIES, INC.",UMH,2,2,145.46,2000.08,2026-12-15,2026-12-15,"Director / Officer (EVP, CFO, Treasurer)",1207934178,2026-11-02,10-Q,0,2,0,plan purchase; possible repeat report,
