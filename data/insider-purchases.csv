@@ -61,6 +61,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001193125-26-493995,1,2026-12-11,1325670,Primis Financial Corp.,FRST,1828079,Diaz Deborah,Director,2026-03-06,950.0,12.764,12125.8,D,Common Stock,none
 0001123292-26-001711,1,2026-12-18,936395,CIENA CORP,CIEN,1558880,KUMAR DEVINDER,Director,2026-03-19,19.0,404.11,7678.09,I,Common Stock,none
 0001222362-26-000017,14,2026-12-11,1665988,Bioventus Inc.,BVS,1222362,NEELS GUIDO J,Director,2026-03-20,13.0,8.58,111.54,D,Class A Common Stock,none
+0001667409-26-000004,1,2026-12-28,750558,QNB CORP.,QNBC,1667409,Cattie Christopher T,Officer (President),2026-03-27,42.0665,38.03,1599.79,D,Common Stock,plan purchase
 0001178913-26-005301,1,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-03-30,400.0,8.0,3200.0,I,,
 0001580642-26-008420,1,2026-12-16,2066993,Origin Real Estate Credit Fund,N/A,1181439,STOLLER LAWRENCE B,Director,2026-04-01,1507.538,9.95,15000.0,D,Origin Real Estate Credit Fund,none
 0001178913-26-005301,2,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-04-07,2.0,7.99,15.98,I,,
@@ -78,39 +79,50 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001193125-26-502099,1,2026-12-18,2042347,"Seaport Therapeutics, Inc.",SPTX,1192752,PETERSON SANDRA E,Director,2026-05-04,16666.0,18.0,299988.0,D,Common Stock,offering
 0001193125-26-502102,1,2026-12-18,2042347,"Seaport Therapeutics, Inc.",SPTX,1496182,HOMBACH ROBERT J.,Director,2026-05-04,13888.0,18.0,249984.0,D,Common Stock,offering
 0001193125-26-502104,1,2026-12-18,2042347,"Seaport Therapeutics, Inc.",SPTX,1820278,Torres Denice,Director,2026-05-04,2777.0,18.0,49986.0,D,Common Stock,offering
+0001213900-26-133754,1,2026-12-29,2014254,FST Corp.,KBSX,2128223,Chao Marie Wen-Chi,Director; Officer (EVP & General Administration),2026-05-04,100.0,1.34,134.0,D,Ordinary Shares,none
 0001213900-26-126407,5,2026-12-03,2027232,Hamilton Lane Credit Income Fund,N/A,1573767,HAMILTON LANE ADVISORS LLC,10% owner; Other,2026-05-06,247524.752,10.1,2500000.0,D,,
 0001222362-26-000017,17,2026-12-11,1665988,Bioventus Inc.,BVS,1222362,NEELS GUIDO J,Director,2026-05-07,32.0,10.8,345.6,D,Class A Common Stock,none
 0001178913-26-005301,6,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-05-11,100.0,7.97,797.0,I,,
 0001178913-26-005301,7,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-05-13,700.0,7.8417,5489.19,I,,
 0001222362-26-000017,18,2026-12-11,1665988,Bioventus Inc.,BVS,1222362,NEELS GUIDO J,Director,2026-05-13,18.0,10.24,184.32,I,Class A Common Stock,none
 0001213900-26-126407,6,2026-12-03,2027232,Hamilton Lane Credit Income Fund,N/A,1573767,HAMILTON LANE ADVISORS LLC,10% owner; Other,2026-05-14,98814.229,10.12,1000000.0,D,,
+0000947871-26-001134,1,2026-12-28,1336917,"Under Armour, Inc.",UA,938869,WATSA V PREM ET AL,10% owner,2026-05-15,1121656.0,5.15,5776528.4,I,Class A Common Shares,none
 0001178913-26-005301,8,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-05-18,100.0,8.0,800.0,I,,
+0000947871-26-001134,2,2026-12-28,1336917,"Under Armour, Inc.",UA,938869,WATSA V PREM ET AL,10% owner,2026-05-19,56093.0,4.99,279904.07,I,Class A Common Shares,none
 0001178913-26-005301,9,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-05-19,250.0,7.926,1981.5,I,,
 0001178913-26-005301,10,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-05-20,1.0,7.89,7.89,I,,
 0001178913-26-005301,11,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-05-21,158.0,7.89,1246.62,I,,
 0001213900-26-126407,7,2026-12-03,2027232,Hamilton Lane Credit Income Fund,N/A,1573767,HAMILTON LANE ADVISORS LLC,10% owner; Other,2026-05-28,49261.084,10.15,500000.0,D,,
 0000950103-26-018613,1,2026-12-01,1799207,AUNA S.A.,AUNA,1868337,Massart Laurent,Officer (EVP Strategy & Equity Cap Mkts),2026-05-29,2500.0,4.1299,10324.75,D,,
+0001667409-26-000004,2,2026-12-28,750558,QNB CORP.,QNBC,1667409,Cattie Christopher T,Officer (President),2026-05-29,171.0,31.61,5405.31,D,Common Stock,none
 0001539497-26-003193,1,2026-12-07,1843724,"LanzaTech Global, Inc.",LNZA,2164892,SITEGROUND CAPITAL LTD,10% owner,2026-06-04,1000.0,6.5,6500.0,I,"Common Stock, par value $0.0000001 per share",none
 0001539497-26-003194,1,2026-12-07,1843724,"LanzaTech Global, Inc.",LNZA,2165683,TZENOV IVO LATCHEZAROV,10% owner,2026-06-04,1000.0,6.5,6500.0,I,"Common Stock, par value $0.0000001 per share",none
 0001539497-26-003193,2,2026-12-07,1843724,"LanzaTech Global, Inc.",LNZA,2164892,SITEGROUND CAPITAL LTD,10% owner,2026-06-12,1000.0,5.55,5550.0,I,"Common Stock, par value $0.0000001 per share",none
 0001539497-26-003193,3,2026-12-07,1843724,"LanzaTech Global, Inc.",LNZA,2164892,SITEGROUND CAPITAL LTD,10% owner,2026-06-12,1000.0,5.5,5500.0,I,"Common Stock, par value $0.0000001 per share",none
 0001539497-26-003194,2,2026-12-07,1843724,"LanzaTech Global, Inc.",LNZA,2165683,TZENOV IVO LATCHEZAROV,10% owner,2026-06-12,1000.0,5.55,5550.0,I,"Common Stock, par value $0.0000001 per share",none
 0001539497-26-003194,3,2026-12-07,1843724,"LanzaTech Global, Inc.",LNZA,2165683,TZENOV IVO LATCHEZAROV,10% owner,2026-06-12,1000.0,5.5,5500.0,I,"Common Stock, par value $0.0000001 per share",none
+0001213900-26-133746,1,2026-12-29,2014254,FST Corp.,KBSX,2125702,CHUANG DAVID,Director; Officer (Chairman and CEO),2026-06-17,5000.0,0.863,4315.0,D,Ordinary Shares,none
 0001580642-26-008420,2,2026-12-16,2066993,Origin Real Estate Credit Fund,N/A,1181439,STOLLER LAWRENCE B,Director,2026-06-23,1004.016,9.96,10000.0,D,Origin Real Estate Credit Fund,none
 0001222362-26-000017,19,2026-12-11,1665988,Bioventus Inc.,BVS,1222362,NEELS GUIDO J,Director,2026-06-25,2.0,9.5804,19.16,D,Class A Common Stock,none
+0001667409-26-000004,3,2026-12-28,750558,QNB CORP.,QNBC,1667409,Cattie Christopher T,Officer (President),2026-06-26,38.6514,43.54,1682.88,D,Common Stock,plan purchase
 0001493152-26-051124,1,2026-11-12,1011060,Nordicus Partners Corp,NORD,2046935,AC Nordic ApS,Director; 10% owner,2026-07-08,20000.0,2.0,40000.0,D,,
+0001213900-26-133746,2,2026-12-29,2014254,FST Corp.,KBSX,2125702,CHUANG DAVID,Director; Officer (Chairman and CEO),2026-07-10,2000.0,0.886,1772.0,D,Ordinary Shares,none
 0000070858-26-000624,1,2026-12-08,1832871,BlackRock 2037 Municipal Target Term Trust,BMN,70858,BANK OF AMERICA CORP /DE/,10% owner,2026-07-12,1000.0,22.1729,22172.9,I,Common Stock,none
 0001178913-26-005301,12,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-13,200.0,8.8125,1762.5,I,,
 0001178913-26-005301,13,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-14,400.0,8.905,3562.0,I,,
 0001178913-26-005301,14,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-15,300.0,8.9833,2694.99,I,,
 0001178913-26-005301,15,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-16,700.0,9.1268,6388.76,I,,
+0001213900-26-133758,1,2026-12-29,2014254,FST Corp.,KBSX,2127899,Tadla Sebastian Waldemar,Director; Officer (Chief Financial Officer),2026-07-16,13.0,0.96,12.48,D,Ordinary Shares,none
 0001178913-26-005301,16,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-17,301.0,8.9254,2686.55,I,,
+0001213900-26-133754,2,2026-12-29,2014254,FST Corp.,KBSX,2128223,Chao Marie Wen-Chi,Director; Officer (EVP & General Administration),2026-07-17,100.0,0.88,88.0,D,Ordinary Shares,none
+0001213900-26-133758,2,2026-12-29,2014254,FST Corp.,KBSX,2127899,Tadla Sebastian Waldemar,Director; Officer (Chief Financial Officer),2026-07-17,2.0,0.8951,1.79,D,Ordinary Shares,none
 0001178913-26-005301,17,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-20,100.0,8.95,895.0,I,,
 0001178913-26-005301,18,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-21,200.0,8.8175,1763.5,I,,
 0001222362-26-000017,21,2026-12-11,1665988,Bioventus Inc.,BVS,1222362,NEELS GUIDO J,Director,2026-07-21,41.0,11.7515,481.81,I,Class A Common Stock,none
 0001178913-26-005301,19,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-22,400.0,8.9293,3571.72,I,,
 0001178913-26-005301,20,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-23,600.0,9.4101,5646.06,I,,
 0001178913-26-005301,21,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-24,600.0,9.2409,5544.54,I,,
+0001213900-26-133746,3,2026-12-29,2014254,FST Corp.,KBSX,2125702,CHUANG DAVID,Director; Officer (Chairman and CEO),2026-07-26,3900.0,0.89,3471.0,D,Ordinary Shares,none
 0001178913-26-005301,22,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-27,300.0,9.26,2778.0,I,,
 0001178913-26-005301,23,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-28,2000.0,8.62,17240.0,I,,
 0001178913-26-005301,24,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-07-29,433.0,8.654,3747.18,I,,
@@ -158,6 +170,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001178913-26-005303,26,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-09-24,104.0,8.1135,843.8,I,,
 0001475597-26-000254,7,2026-11-19,1712762,"bioAffinity Technologies, Inc.",BIAF,1475597,HRT FINANCIAL LP,10% owner,2026-09-24,30065.0,7.668,230538.42,D,,
 0001475597-26-000254,9,2026-11-19,1712762,"bioAffinity Technologies, Inc.",BIAF,1475597,HRT FINANCIAL LP,10% owner,2026-09-25,7271.0,7.8065,56761.06,D,,
+0001667409-26-000004,4,2026-12-28,750558,QNB CORP.,QNBC,1667409,Cattie Christopher T,Officer (President),2026-09-25,37.4826,45.3,1697.96,D,Common Stock,plan purchase
 0001178913-26-005303,27,2026-11-19,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-09-28,2100.0,8.2557,17336.97,I,,
 0001475597-26-000254,11,2026-11-19,1712762,"bioAffinity Technologies, Inc.",BIAF,1475597,HRT FINANCIAL LP,10% owner,2026-09-28,10734.0,7.6438,82048.55,D,,
 0001475597-26-000254,12,2026-11-19,1712762,"bioAffinity Technologies, Inc.",BIAF,1475597,HRT FINANCIAL LP,10% owner,2026-09-28,2.0,8.09,16.18,D,,
@@ -1487,6 +1500,8 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001437749-26-037784,2,2026-11-19,1053691,CervoMed Inc.,CRVO,1197014,ALAM JOHN J,Director; Officer (CEO & President); 10% owner,2026-11-18,76319.0,1.53,116768.07,D,,
 0001437749-26-037805,1,2026-11-20,1069530,"FILANA THERAPEUTICS, INC.",FLNA,1562371,Barry Richard,Director; Officer (President & CEO),2026-11-18,44851.0,0.52,23322.52,I,,
 0001437749-26-037807,1,2026-11-20,1069530,"FILANA THERAPEUTICS, INC.",FLNA,2001911,Anderson Robert Eugene Jr,Director,2026-11-18,19000.0,0.52,9880.0,D,,
+0001437749-26-040983,1,2026-12-31,1053691,CervoMed Inc.,CRVO,1335822,Gregoire Sylvie,Director; 10% owner,2026-11-18,23681.0,1.51,35758.31,I,Common Stock,none
+0001437749-26-040983,2,2026-12-31,1053691,CervoMed Inc.,CRVO,1335822,Gregoire Sylvie,Director; 10% owner,2026-11-18,76319.0,1.53,116768.07,I,Common Stock,none
 0001458423-26-000012,3,2026-11-18,1970622,"USA Rare Earth, Inc.",USAR,1458423,BLITZER MICHAEL,Director,2026-11-18,100000.0,6.6412,664120.0,I,,
 0001462418-26-000060,1,2026-11-19,1462418,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,ASPS,1621907,RITTS GREGORY J.,Officer (Chief Legal & Admin Officer),2026-11-18,50.0,5.85,292.5,D,,
 0001464631-26-000010,1,2026-11-20,1449794,"Embassy Bancorp, Inc.",EMYB,1464631,Lobach David M Jr,"Director; Officer (Chairman, President and CEO)",2026-11-18,50.0,20.65,1032.5,D,,
@@ -2146,6 +2161,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001540655-26-000038,1,2026-11-24,1520006,Matador Resources Co,MTDR,1540655,Foran Joseph Wm,Director; Officer (Chairman and CEO),2026-11-23,3000.0,47.83,143490.0,D,,
 0001546628-26-000004,1,2026-11-23,276720,PURE CYCLE CORP,PCYO,1546628,Spezialy Marc Stephen,Officer (Chief Financial Officer),2026-11-23,500.0,9.67,4835.0,D,,
 0001581001-26-000012,1,2026-11-24,1399520,"ONE Group Hospitality, Inc.",STKS,1581001,Segal Jonathan,Director,2026-11-23,15000.0,1.015,15225.0,D,,
+0001596063-26-000011,1,2026-12-29,1702750,"BYLINE BANCORP, INC.",BY,1596063,Howe Douglas D,"Officer (Sr. Vice President, Treasurer)",2026-11-23,3000.0,37.465,112395.0,I,Common Stock,none
 0001620576-26-000010,1,2026-11-24,913760,StoneX Group Inc.,SNEX,1620576,Lyon Charles M,Officer (President),2026-11-23,10418.0,38.56,401718.08,D,,
 0001628280-26-075614,2,2026-11-24,1876431,Prenetics Global Ltd,PRE,1695607,Rosin Brian J,Officer (CFO of IM8 (US) LLC),2026-11-23,10000.0,10.0,100000.0,D,,
 0001628280-26-075637,1,2026-11-24,1928446,"Granite Ridge Resources, Inc.",GRNT,2112743,Kettler Ronald Kyle,Officer (Chief Financial Officer),2026-11-23,5000.0,5.49,27450.0,D,,
@@ -2486,6 +2502,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001829126-26-012965,1,2026-11-30,1826397,AVAX ONE TECHNOLOGY LTD.,AVX,2157822,Wlezien Alexander M.,10% owner,2026-11-25,1178.0,2.76,3251.28,I,,
 0001866675-26-000009,2,2026-11-25,719413,HECLA MINING CO/DE/,HL,1866675,Andres Dale,Director,2026-11-25,5000.0,10.55,52750.0,D,,
 0001881975-26-000005,1,2026-11-30,1987240,SCHMID Group N.V.,SHMD,1881975,Speth Ralf,Director,2026-11-25,63689.0,1.81,115277.09,D,,
+0001887436-26-000007,1,2026-12-28,1401040,DiaMedica Therapeutics Inc.,DMAC,1887436,TRILL AB,10% owner,2026-11-25,1562500.0,7.9752,12461250.0,I,Common Stock,none
 0001964493-26-000012,1,2026-11-25,1964333,Burke & Herbert Financial Services Corp.,BHRB,1964493,McLaughlin Shawn Patrick,Director,2026-11-25,500.0,68.75,34375.0,D,,
 0001976329-26-000005,1,2026-11-30,1227500,EQUITY BANCSHARES INC,EQBK,1976329,Sems Richard M,"Officer (Chief Executive Officer, Bank)",2026-11-25,110.0,47.08,5178.8,D,,
 0001977206-26-000013,1,2026-11-30,1828536,"Energy Vault Holdings, Inc.",NRGV,1977206,Ladwa Akshay,Officer (Chief Operations Officer),2026-11-25,7000.0,2.955,20685.0,D,,
@@ -2727,6 +2744,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001666120-26-000045,2,2026-12-01,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-11-30,4570.0,145.5689,665249.87,I,,
 0001666120-26-000045,3,2026-12-01,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-11-30,6024.0,146.4068,881954.56,I,,
 0001666120-26-000045,4,2026-12-01,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-11-30,2506.0,144.7975,362862.54,I,,
+0001667409-26-000004,5,2026-12-28,750558,QNB CORP.,QNBC,1667409,Cattie Christopher T,Officer (President),2026-11-30,147.0,38.93,5722.71,D,Common Stock,none
 0001671026-26-000004,1,2026-12-01,1339970,aTYR PHARMA INC,ATYR,1671026,Shukla Sanjay,Director; Officer (President and CEO),2026-11-30,5031.0,4.1537,20897.26,D,,
 0001673358-26-000171,2,2026-12-01,1673358,"Yum China Holdings, Inc.",YUMC,1614732,DIMITRIEF ALEXANDER,Director,2026-11-30,1309.0,52.68,68958.12,D,,
 0001683168-26-009210,1,2026-12-01,1956955,"Unusual Machines, Inc.",UMAC,1840143,Evans Allan Thomas,Director; Officer (Chief Executive Officer),2026-11-30,100000.0,9.9159,991590.0,D,,
@@ -3570,6 +3588,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001104659-26-137012,1,2026-12-14,1979330,"NB Bancorp, Inc.",NBBK,1246206,EVANGELISTA PAUL A,"Officer (EVP, Dir Spec. Bank. Ctr.)",2026-12-10,700.0,20.41,14287.0,D,Common Stock,none
 0001104659-26-137042,1,2026-12-14,1662684,"KULR Technology Group, Inc.",KULR,2132966,Kimel Michael Philip,Officer (Chief Financial Officer),2026-12-10,13000.0,1.3089,17015.7,D,Common Stock,none
 0001104659-26-137043,1,2026-12-14,1662684,"KULR Technology Group, Inc.",KULR,2071885,Yamamoto Jay Koichi,Officer (General Counsel & Secretary),2026-12-10,15000.0,1.3,19500.0,D,Common Stock,none
+0001104659-26-142036,1,2026-12-31,1884046,Spark I Acquisition Corp,SPKLU,1988480,Rhee James,Director; Officer (Director; CEO),2026-12-10,180.0,11.82,2127.6,I,Class A Ordinary Shares,none
 0001166573-26-000008,2,2026-12-10,1589061,"Gyrodyne, LLC",GYRO,1166573,TOWERVIEW LLC,10% owner,2026-12-10,764.0,4.45,3399.8,D,Common Shares,none
 0001178913-26-005657,2,2026-12-11,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-10,300.0,5.2333,1569.99,I,Ordinary Shares,none
 0001182684-26-000030,2,2026-12-10,1559432,"TXO Partners, L.P.",TXO,1182684,SIMPSON BOB R,Director; 10% owner,2026-12-10,60567.0,12.5913,762617.27,D,Common Units,none
@@ -3709,6 +3728,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001104659-26-137456,1,2026-12-15,1551901,Stellus Capital Investment Corp,SCM,1561515,Ladd Robert T.,Director; Officer (President and CEO),2026-12-11,8233.0,5.79,47669.07,D,Common Stock,plan purchase
 0001104659-26-137460,1,2026-12-15,1868941,"Fluence Energy, Inc.",FLNC,1942815,Falu Ricardo Manuel,Director,2026-12-11,9805.0,5.0987,49992.75,D,Class A Common Stock,none
 0001104659-26-137464,1,2026-12-15,1717307,Industrial Logistics Properties Trust,ILPT,1273871,PORTNOY ADAM D.,Director,2026-12-11,28044.0,5.518,154746.79,I,Common Shares of Beneficial Interest,none
+0001104659-26-142036,2,2026-12-31,1884046,Spark I Acquisition Corp,SPKLU,1988480,Rhee James,Director; Officer (Director; CEO),2026-12-11,220.0,11.9,2618.0,D,Class A Ordinary Shares,none
 0001123292-26-001690,1,2026-12-15,1134115,INTERNATIONAL TOWER HILL MINES LTD,THM,2150768,Wiens David Victor,Director; Officer (Chief Executive Officer),2026-12-11,10000.0,1.25,12500.0,D,Common Stock,none
 0001140361-26-048098,1,2026-12-15,803164,CHOICEONE FINANCIAL SERVICES INC,COFS,1789012,Burke Michael J. Jr.,Director; Officer (President),2026-12-11,150.0,32.1,4815.0,I,Common Stock,none
 0001140361-26-048100,1,2026-12-15,803164,CHOICEONE FINANCIAL SERVICES INC,COFS,1788991,McConnell Gregory A,Director,2026-12-11,1000.0,32.2,32200.0,D,Common Stock,none
@@ -4190,6 +4210,9 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001104659-26-139213,1,2026-12-18,1568194,FS Credit Opportunities Corp.,FSCO,1438253,Forman Michael C.,Director; Officer (See Remarks),2026-12-16,53533.0,4.54,243039.82,I,Common Stock,none
 0001104659-26-139213,2,2026-12-18,1568194,FS Credit Opportunities Corp.,FSCO,1438253,Forman Michael C.,Director; Officer (See Remarks),2026-12-16,53533.0,4.54,243039.82,I,Common Stock,none
 0001104659-26-139213,3,2026-12-18,1568194,FS Credit Opportunities Corp.,FSCO,1438253,Forman Michael C.,Director; Officer (See Remarks),2026-12-16,53533.0,4.54,243039.82,I,Common Stock,none
+0001104659-26-140735,1,2026-12-28,1884046,Spark I Acquisition Corp,SPKLU,1988478,Jang Kurtis,Director; Officer (Chief Operating Officer),2026-12-16,105.0,11.9,1249.5,D,Class A ordinary shares,none
+0001104659-26-141032,1,2026-12-28,1884046,Spark I Acquisition Corp,SPKLU,1993685,Ling Antony,Director,2026-12-16,150.0,11.9,1785.0,D,Class A ordinary shares,none
+0001104659-26-141032,2,2026-12-28,1884046,Spark I Acquisition Corp,SPKLU,1993685,Ling Antony,Director,2026-12-16,150.0,11.9,1785.0,I,Class A ordinary shares,none
 0001123292-26-001707,1,2026-12-18,1134115,INTERNATIONAL TOWER HILL MINES LTD,THM,2150768,Wiens David Victor,Director; Officer (Chief Executive Officer),2026-12-16,10000.0,1.17,11700.0,D,Common Stock,none
 0001140361-26-048428,1,2026-12-17,99614,TRI-CONTINENTAL Corp,TY,1291099,Clarke Michael G,Officer (President and PEO),2026-12-16,100.0,28.73,2873.0,D,Tri-Continental Corporation Common Stock,none
 0001140361-26-048431,1,2026-12-17,1471420,"Columbia Seligman Premium Technology Growth Fund, Inc.",STK,1291099,Clarke Michael G,Officer (President and PEO),2026-12-16,100.0,48.115,4811.5,D,"Columbia Seligman Premium Technology Growth Fund, Inc. (STK)",none
@@ -4269,6 +4292,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001850778-26-000004,1,2026-12-18,740806,F&M BANK CORP,FMBM,1850778,Wilkerson Aubrey M.,Director; Officer (CEO),2026-12-16,136.0,44.11,5998.96,D,Common Stock,none
 0001865200-26-000116,1,2026-12-18,1865200,"Angel Studios, Inc.",ANGX,1597870,Sarowitz Steven I,Director,2026-12-16,228330.0,4.065,928161.45,D,"Class A Common Stock, par value $0.0001 per share",none
 0002008989-26-000010,1,2026-12-16,711669,COLONY BANKCORP INC,CBAN,2008989,Shelnutt Derek,Officer (CFO),2026-12-16,500.0,16.7,8350.0,D,"COLONY BANKCORP, INC COMMON STOCK",none
+0002014737-26-000007,1,2026-12-28,1976685,Institutional Investment Strategy Fund,XIVYX,2014737,O'Neil Brian Stephen,Director,2026-12-16,13470.616,12.67,170672.7,D,Institutional Investment Strategy Fund - Founder Class Share,none
 0002033484-26-000001,2,2026-12-17,23194,COMSTOCK RESOURCES INC,CRK,2033484,"JWJ BES, LLC",10% owner,2026-12-16,424278.0,10.0658,4270697.49,D,Common Stock,none
 0002039454-26-000009,1,2026-12-18,1048268,"IES Holdings, Inc.",IESC,2039454,Fouts John Louis,Director,2026-12-16,2500.0,177.98,444950.0,I,Common Stock,none
 0002051327-26-000028,1,2026-12-16,711669,COLONY BANKCORP INC,CBAN,2051327,Canup Edward G,Officer (CHIEF BANKING OFFICER),2026-12-16,500.0,16.65,8325.0,D,"COLONY BANKCORP, INC COMMON STOCK",none
@@ -4323,6 +4347,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001104659-26-139750,1,2026-12-21,319655,SAN JUAN BASIN ROYALTY TRUST,SJT,1168602,OLIVER ERIC L,10% owner,2026-12-17,35909.0,4.55,163385.95,I,Units of Beneficial Interest,not common stock
 0001104659-26-139757,1,2026-12-21,881787,CROSS TIMBERS ROYALTY TRUST,CRT,1168602,OLIVER ERIC L,10% owner,2026-12-17,7239.0,13.39,96930.21,I,Units of Beneficial Interest,not common stock
 0001104659-26-139757,2,2026-12-21,881787,CROSS TIMBERS ROYALTY TRUST,CRT,1168602,OLIVER ERIC L,10% owner,2026-12-17,5591.0,13.99,78218.09,I,Units of Beneficial Interest,not common stock
+0001104659-26-142036,3,2026-12-31,1884046,Spark I Acquisition Corp,SPKLU,1988480,Rhee James,Director; Officer (Director; CEO),2026-12-17,100.0,11.86,1186.0,D,Class A Ordinary Shares,none
 0001174567-26-000007,1,2026-12-18,946563,RETRACTABLE TECHNOLOGIES INC,RVP,1174567,SHAW THOMAS J,Director; Officer (PRESIDENT AND CEO); 10% owner,2026-12-17,18490.0,0.59,10909.1,D,Common Stock,none
 0001178913-26-005783,2,2026-12-18,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-17,290.0,5.2379,1518.99,I,Ordinary Shares,none
 0001193125-26-501304,1,2026-12-17,862831,FINANCIAL INSTITUTIONS INC,FISI,1991206,Bovenzi David,Director,2026-12-17,400.0,34.91,13964.0,D,Common Stock,none
@@ -4352,6 +4377,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001213900-26-131061,6,2026-12-18,1490349,PhenixFIN Corp,PFX,1358538,Lorber David A,Director; Officer (CHAIRMAN AND CEO); 10% owner,2026-12-17,256.0,44.34,11351.04,D,COMMON STOCK,none
 0001213900-26-131509,1,2026-12-21,1702780,"Optimum Communications, Inc.",OPTU,1201333,SUBIN NEIL S,10% owner,2026-12-17,5000000.0,0.5,2500000.0,I,Class A Common Stock,none
 0001213900-26-131616,1,2026-12-21,1970544,iTonic Holdings Ltd,ITOC,2124906,Zhang Jianfei,Director; Officer (Chairman and CEO),2026-12-17,9520750.0,0.0016,15233.2,I,Class B Ordinary Shares,private placement
+0001213900-26-133754,3,2026-12-29,2014254,FST Corp.,KBSX,2128223,Chao Marie Wen-Chi,Director; Officer (EVP & General Administration),2026-12-17,100.0,1.22,122.0,D,Ordinary Shares,none
 0001214659-26-015640,3,2026-12-18,102109,"DeFi Capital Markets, Inc.",DCM,1212502,AULT MILTON C III,Director; 10% owner,2026-12-17,3000.0,3.8941,11682.3,I,Common Stock,none
 0001214659-26-015640,4,2026-12-18,102109,"DeFi Capital Markets, Inc.",DCM,1212502,AULT MILTON C III,Director; 10% owner,2026-12-17,400.0,3.7013,1480.52,D,Common Stock,none
 0001304079-26-000016,1,2026-12-18,1708527,ELUTIA INC.,ELUT,1304079,Ferguson Matthew,Officer (CHIEF FINANCIAL OFFICER),2026-12-17,70000.0,1.02,71400.0,D,Class A Common Stock,none
@@ -4382,6 +4408,8 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001493152-26-057654,1,2026-12-21,1156041,"ABUNDIA GLOBAL IMPACT GROUP, INC.",AGIG,2076180,Gillespie Edward Oliver,Director; Officer (Chief Executive Officer),2026-12-17,10000.0,0.55,5500.0,D,Common Stock,none
 0001493152-26-057727,1,2026-12-21,1958777,"FibroBiologics, Inc.",FBLG,2010662,Khoja Hamid,Director; Officer (Chief Scientific Officer),2026-12-17,950570.0,0.0532,50570.32,D,Common Stock,private placement
 0001493152-26-058134,1,2026-12-23,1958777,"FibroBiologics, Inc.",FBLG,2171715,Lewis Jon Slade,Director,2026-12-17,2851711.0,0.0553,157699.62,D,Common Stock,private placement
+0001493152-26-058366,1,2026-12-28,1986694,Bradbury Capital Inc.,BBCI,2159016,LOO SEE YUEN,Director; Officer (Chief Executive Officer); 10% owner,2026-12-17,19119.0,4.09,78196.71,I,Ordinary Shares,none
+0001493152-26-058540,1,2026-12-28,2023796,Fitness Champs Holdings Ltd,FCHL,2097121,Lee Joyce Jue Hui,Director; Officer (CEO & Director); 10% owner,2026-12-17,130000.0,0.56,72800.0,I,Class A ordinary shares,private placement; from the issuer
 0001510281-26-000555,1,2026-12-18,855887,"BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",DSM,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-17,217906.0,5.25,1144006.5,I,Common Stock,none
 0001510281-26-000556,1,2026-12-18,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-17,50812.0,19.15,973049.8,I,Common Stock,none
 0001510281-26-000557,1,2026-12-18,818972,"BNY MELLON STRATEGIC MUNICIPALS, INC.",LEO,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-17,143075.0,5.6,801220.0,I,Common Stock,none
@@ -4396,6 +4424,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001628280-26-080305,1,2026-12-18,1715497,Borr Drilling Ltd,BORR,2116137,Snowling Harvey Edward,Officer (Chief Operating Officer),2026-12-17,150000.0,1.66,249000.0,D,Common Shares,none
 0001628280-26-080674,1,2026-12-21,1108134,Beacon Financial Corp,BBT,1346679,Hill Willard I JR,Director,2026-12-17,500.0,27.1,13550.0,I,Common Stock,none
 0001628280-26-080714,1,2026-12-21,1874315,Satellogic Inc.,SATL,2152526,Greer Dustin Yoshio,Officer (CFO),2026-12-17,20000.0,2.1798,43596.0,I,Class A Common Stock,none
+0001653242-26-000191,1,2026-12-29,1653242,Bank of N.T. Butterfield & Son Ltd,NTB,1829065,Lynch Mark T,Director,2026-12-17,1818.0,51.15,92990.7,D,Ordinary shares,none
 0001654954-26-010789,1,2026-12-22,1375205,UR-ENERGY INC,URG,1401432,Parker Thomas H,Director,2026-12-17,22902.0,0.3668,8400.45,D,Common Shares,none
 0001666120-26-000058,1,2026-12-18,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-17,500.0,127.3838,63691.9,I,Class A Common Stock,none
 0001666120-26-000058,2,2026-12-18,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-17,2400.0,126.2129,302910.96,I,Class A Common Stock,none
@@ -4432,6 +4461,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001104659-26-140051,1,2026-12-22,1903382,"Bluerock Homes Trust, Inc.",BHM,1600432,Vohs Christopher J.,Officer (CFO and Treasurer),2026-12-18,2400.0,22.5,54000.0,D,"Bluerock Homes Trust, Inc. Series B Preferred Stock",offering; not common stock
 0001104659-26-140122,1,2026-12-22,1800315,"Damora Therapeutics, Inc.",DMRA,1802528,Fairmount Funds Management LLC,Director; 10% owner,2026-12-18,333333.0,30.0,9999990.0,I,Ordinary Shares,none
 0001104659-26-140492,2,2026-12-23,1357971,Energy Services of America CORP,ESOA,1270979,REYNOLDS DOUGLAS V,Director; Officer (President); 10% owner,2026-12-18,10800.0,8.17,88236.0,I,Common Stock,none
+0001104659-26-142036,4,2026-12-31,1884046,Spark I Acquisition Corp,SPKLU,1988480,Rhee James,Director; Officer (Director; CEO),2026-12-18,300.0,11.88,3564.0,D,Class A Ordinary Shares,none
 0001140361-26-048942,1,2026-12-21,1530804,Tronox Holdings plc,TROX,1583731,Srivisal John,"Officer (SVP, Chief Financial Officer)",2026-12-18,170000.0,1.7455,296735.0,D,Common Stock,none
 0001140361-26-049037,1,2026-12-21,2041900,Columbia Credit Income Opportunities Fund,CCCZX,1291099,Clarke Michael G,Officer (President and PEO),2026-12-18,607.555,19.06,11580.0,D,Columbia Credit Income Opportunities Fund Institutional Cls,none
 0001178579-26-000031,2,2026-12-18,1516551,"Skye Bioscience, Inc.",SKYE,1178579,TANG KEVIN,10% owner,2026-12-18,824.0,0.97,799.28,I,Common Stock,none
@@ -4474,6 +4504,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001493152-26-057517,4,2026-12-18,1532619,Power REIT,PW,1479527,Lesser David H,"Director; Officer (CEO, CFO, Secretary, Treasurer)",2026-12-18,1676.0,5.15,8631.4,D,7.75% Series A Cumulative Redeemable Perpetual Preferred,not common stock
 0001493152-26-057584,2,2026-12-21,1156041,"ABUNDIA GLOBAL IMPACT GROUP, INC.",AGIG,1508592,LONGO PETER F.,Director,2026-12-18,15000.0,0.51,7650.0,D,Common Stock,none
 0001493152-26-057654,2,2026-12-21,1156041,"ABUNDIA GLOBAL IMPACT GROUP, INC.",AGIG,2076180,Gillespie Edward Oliver,Director; Officer (Chief Executive Officer),2026-12-18,15000.0,0.56,8400.0,D,Common Stock,none
+0001493152-26-058366,2,2026-12-28,1986694,Bradbury Capital Inc.,BBCI,2159016,LOO SEE YUEN,Director; Officer (Chief Executive Officer); 10% owner,2026-12-18,19000.0,4.08,77520.0,I,Ordinary Shares,none
 0001510281-26-000559,1,2026-12-21,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-18,1544.0,9.76,15069.44,I,Common Stock,none
 0001510281-26-000560,1,2026-12-21,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-18,4827.0,19.34,93354.18,I,Common Stock,none
 0001510281-26-000561,1,2026-12-21,855887,"BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",DSM,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-18,255100.0,5.22,1331622.0,I,Common Stock,none
@@ -4525,6 +4556,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001035422-26-000025,1,2026-12-22,1035422,"CTT PHARMACEUTICAL HOLDINGS, INC.",CTTH,1035422,"CTT PHARMACEUTICAL HOLDINGS, INC.",Director,2026-12-21,2500.0,0.085,212.5,D,CTTH,none
 0001046179-26-000882,1,2026-12-23,1046179,TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD,TSM,2114031,Hsu Kuo-Chin,Officer (VP),2026-12-21,300.0,359.0,107700.0,I,American Depositary Shares (TSM),none
 0001058874-26-000001,1,2026-12-22,917225,SOLITARIO RESOURCES CORP.,XPL,1058874,HERALD CHRISTOPHER E,Director; Officer (CEO and President),2026-12-21,20000.0,0.32,6400.0,D,commmon,none
+0001072613-26-000976,1,2026-12-29,887396,EMPIRE PETROLEUM CORP,EP,1670677,Mulacek Phil E,Director; 10% owner,2026-12-21,1776.0,3.03,5381.28,I,Common Stock,none
 0001079973-26-001647,1,2026-12-21,1282224,"Dolphin Entertainment, Inc.",DLPN,1520776,O'Dowd William IV,Director; Officer (Chief Executive Officer); 10% owner,2026-12-21,4800.0,0.992,4761.6,D,Common Stock,none
 0001104659-26-139650,1,2026-12-21,1564180,KNOT Offshore Partners LP,KNOP,1681573,Seglem Trygve,Director,2026-12-21,4036424.0,12.5,50455300.0,I,Common Units,none
 0001104659-26-140009,2,2026-12-22,1841330,Pasithea Therapeutics Corp.,KTTA,2068530,Coastlands Capital LP,10% owner,2026-12-21,125000.0,0.3976,49700.0,I,Common Stock,none
@@ -4532,6 +4564,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001104659-26-140492,3,2026-12-23,1357971,Energy Services of America CORP,ESOA,1270979,REYNOLDS DOUGLAS V,Director; Officer (President); 10% owner,2026-12-21,1500.0,8.51,12765.0,I,Common Stock,none
 0001104659-26-140613,1,2026-12-23,881787,CROSS TIMBERS ROYALTY TRUST,CRT,1168602,OLIVER ERIC L,10% owner,2026-12-21,3240.0,13.87,44938.8,I,Units of Beneficial Interest,not common stock
 0001104659-26-140616,1,2026-12-23,319655,SAN JUAN BASIN ROYALTY TRUST,SJT,1168602,OLIVER ERIC L,10% owner,2026-12-21,36624.0,4.88,178725.12,I,Units of Beneficial Interest,not common stock
+0001104659-26-142036,5,2026-12-31,1884046,Spark I Acquisition Corp,SPKLU,1988480,Rhee James,Director; Officer (Director; CEO),2026-12-21,200.0,11.83,2366.0,D,Class A Ordinary Shares,none
 0001140361-26-049487,1,2026-12-23,718332,"RAVE RESTAURANT GROUP, INC.",RAVE,2016566,Rooney Jay,Officer (Interim President and CFO),2026-12-21,10000.0,2.14,21400.0,D,Common Stock,none
 0001178913-26-005854,1,2026-12-23,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-21,644.0,5.15,3316.6,I,Ordinary Shares,none
 0001193125-26-504574,1,2026-12-21,944745,"CIVISTA BANCSHARES, INC.",CIVB,1941388,Weaks Nathan E,Other,2026-12-21,500.0,24.565,12282.5,I,Common,none
@@ -4559,10 +4592,12 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001435109-26-000180,1,2026-12-22,1885551,"Fundrise Income Real Estate Fund, LLC",NONE,1910629,Monte Mark David,Director,2026-12-21,77.7256,10.13,787.36,D,COMMON SHARES,none
 0001435109-26-000181,1,2026-12-22,1777677,"Fundrise Real Estate Interval Fund, LLC",NONE,1845014,Booth Richard Whitaker,Other,2026-12-21,41.9815,11.91,500.0,D,COMMON SHARES,none
 0001437749-26-040617,2,2026-12-22,744825,AMERICAN SHARED HOSPITAL SERVICES,AMS,1609580,Stachowiak Raymond C,Director; Officer (Executive Chairman); 10% owner,2026-12-21,8612.0,1.05,9042.6,I,"Common Stock, No Par Value",none
+0001437749-26-040969,1,2026-12-31,1463913,US Alliance Corp,USAC,1679388,Brier Jack H.,"Director; Officer (Chairman, President, and CEO)",2026-12-21,28154.0,1.0,28154.0,D,Restricted Common Stock,none
 0001475597-26-000268,1,2026-12-23,1692415,"Co-Diagnostics, Inc.",CODX,1475597,HRT FINANCIAL LP,10% owner,2026-12-21,2954.0,0.5736,1694.41,D,Common Stock,none
 0001493152-26-057972,1,2026-12-23,1799788,"Greenwich LifeSciences, Inc.",GLSI,1806925,Hallock Kenneth,Director; Officer (CEO and CFO); 10% owner,2026-12-21,62305.0,16.05,999995.25,I,Common Stock,none
 0001493152-26-058140,1,2026-12-23,1567892,Keenova Therapeutics plc,NONE,1278951,GOLDENTREE ASSET MANAGEMENT LP,10% owner,2026-12-21,100000.0,87.5,8750000.0,I,Ordinary Shares,none
 0001493152-26-058218,1,2026-12-23,1156041,"ABUNDIA GLOBAL IMPACT GROUP, INC.",AGIG,2076180,Gillespie Edward Oliver,Director; Officer (Chief Executive Officer),2026-12-21,3027.0,0.56,1695.12,D,Common Stock,none
+0001493152-26-058366,3,2026-12-28,1986694,Bradbury Capital Inc.,BBCI,2159016,LOO SEE YUEN,Director; Officer (Chief Executive Officer); 10% owner,2026-12-21,20358.0,3.43,69827.94,I,Ordinary Shares,none
 0001510281-26-000564,1,2026-12-22,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-21,6090.0,9.84,59925.6,I,Common Stock,none
 0001510281-26-000566,1,2026-12-22,855887,"BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",DSM,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-21,1100.0,5.24,5764.0,I,Common Stock,none
 0001510281-26-000567,1,2026-12-22,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-21,978.0,19.71,19276.38,I,Common Stock,none
@@ -4584,6 +4619,7 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001683168-26-009741,2,2026-12-22,843006,ACCESS Newswire Inc.,ACCS,1493578,Pollard Wesley T,Director,2026-12-21,1200.0,3.99,4788.0,D,Common Stock,none
 0001698638-26-000012,1,2026-12-22,712534,FIRST MERCHANTS CORP,FRME,1698638,FISHER MICHAEL J,Director,2026-12-21,460.0,32.64,15014.4,D,Common Stock,none
 0001718133-26-000008,1,2026-12-22,1703079,XAI Floating Rate & Alternative Income Trust,XFLT,1718133,Spence John Yogi,Officer (Vice President),2026-12-21,1000.0,14.33,14330.0,D,Common Shares of Beneficial Ownership,none
+0001753926-26-002502,1,2026-12-28,1266806,"Vivani Medical, Inc.",VANI,1624919,Williams Gregg,Director; 10% owner,2026-12-21,1032.0,1.38,1424.16,I,Common Stock,none
 0001812044-26-000007,2,2026-12-21,1495320,"Vera Bradley, Inc.",VRA,1812044,Meslow Andrew,Director,2026-12-21,5000.0,5.39,26950.0,D,Common Shares,none
 0001812044-26-000007,3,2026-12-21,1495320,"Vera Bradley, Inc.",VRA,1812044,Meslow Andrew,Director,2026-12-21,5000.0,4.99,24950.0,D,Common Shares,none
 0002114118-26-000002,1,2026-12-23,2025416,OBOOK HOLDINGS INC.,OWLS,2114118,WANG HSIANG CHIH,Director,2026-12-21,10000.0,0.5211,5211.0,D,Class A Common Shares,none
@@ -4591,8 +4627,11 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0002162082-26-000010,1,2026-12-23,1089872,"GAIA, INC",GAIA,2162082,"Carson, LLC",10% owner,2026-12-21,70000.0,1.2312,86184.0,D,Class A Common Stock,none
 0002162082-26-000010,2,2026-12-23,1089872,"GAIA, INC",GAIA,2162082,"Carson, LLC",10% owner,2026-12-21,70000.0,1.2312,86184.0,I,Class A Common Stock,none
 0002169531-26-000002,1,2026-12-23,6281,ANALOG DEVICES INC,ADI,2169531,Oshana Robert,Officer (Chief of Software Digital & AI),2026-12-21,15.856,364.096,5773.11,D,Comm Stock - $.16-2/3 value,plan purchase
+0000902664-26-004993,1,2026-12-28,1839530,"XBP Global Holdings, Inc.",XBP,1312908,"Gates Capital Management, Inc.",10% owner,2026-12-22,2887.0,2.7856,8042.03,I,"Common Stock, par value $0.0001 per share (""Common Stock"")",none
 0000919574-26-008574,3,2026-12-22,1782223,"Pyxis Oncology, Inc.",PYXS,2039349,GordonMD Global Investments LP,10% owner,2026-12-22,31100.0,1.9976,62125.36,I,"Common Stock, par value $0.001 per share",none
+0000921895-26-003399,1,2026-12-28,1482541,BNB Standard Corp,BNC,2098271,YZILabs Management Ltd.,10% owner,2026-12-22,267651.0,3.0262,809965.46,D,"Common Stock, par value $0.00001 per share",none
 0001046179-26-000883,1,2026-12-23,1046179,TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD,TSM,2114024,Yuan Lipen,Officer (VP),2026-12-22,1000.0,62.85,62850.0,D,Common Shares (2330.TW),none
+0001072613-26-000976,2,2026-12-29,887396,EMPIRE PETROLEUM CORP,EP,1670677,Mulacek Phil E,Director; 10% owner,2026-12-22,275.0,3.05,838.75,I,Common Stock,none
 0001104659-26-140613,2,2026-12-23,881787,CROSS TIMBERS ROYALTY TRUST,CRT,1168602,OLIVER ERIC L,10% owner,2026-12-22,6032.0,14.09,84990.88,I,Units of Beneficial Interest,not common stock
 0001104659-26-140616,2,2026-12-23,319655,SAN JUAN BASIN ROYALTY TRUST,SJT,1168602,OLIVER ERIC L,10% owner,2026-12-22,10539.0,5.01,52800.39,I,Units of Beneficial Interest,not common stock
 0001104659-26-140632,1,2026-12-23,1318484,Citi Trends Inc,CTRN,1229332,JENKINS MARGARET L,Director,2026-12-22,1000.0,36.3,36300.0,D,Common Stock,none
@@ -4607,6 +4646,9 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001193125-26-508581,1,2026-12-23,1925309,Sixth Street Lending Partners,NONE,1767067,Doddy Hurley,Director,2026-12-22,1759.0,28.79,50641.61,D,"Common shares of beneficial interest, par value $0.001",plan purchase
 0001193125-26-508582,1,2026-12-23,1925309,Sixth Street Lending Partners,NONE,1240367,HIGGINBOTHAM RICHARD A,Director,2026-12-22,1759.0,28.79,50641.61,D,"Common shares of beneficial interest, par value $0.001",none
 0001193125-26-508951,1,2026-12-23,1802883,"Agora, Inc.",API,1843236,Zhao Bin,Director; Officer (Chief Executive Officer),2026-12-22,13822.0,3.9914,55169.13,I,ADS,none
+0001193125-26-509112,1,2026-12-28,1713334,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,MSC,1958709,HO LAWRENCE YAU LUNG,Director,2026-12-22,9564.0,0.2636,2521.07,I,Class A Ordinary shares,none
+0001193125-26-510786,1,2026-12-28,1708259,LexinFintech Holdings Ltd.,LX,1730801,Xiao Wenjie,Director; Officer (Chief Executive Officer),2026-12-22,100000.0,0.96,96000.0,I,American depositary shares,none
+0001202557-26-000016,1,2026-12-28,1510964,"CV Sciences, Inc.",CVSI,1202557,CHEEVER CHARLIE E III,10% owner,2026-12-22,240001.0,0.01,2400.01,D,Common,none
 0001213900-26-131834,1,2026-12-22,1901215,BRENX LTD.,BRNX,2117759,Sasson Avi,Officer (Chief Operations Officer),2026-12-22,4000.0,0.769,3076.0,D,Ordinary Shares,none
 0001213900-26-131835,1,2026-12-22,1901215,BRENX LTD.,BRNX,2097861,Brenmiller Doron,Director; Officer (Chief Business Officer),2026-12-22,3688.0,0.769,2836.07,D,Ordinary Shares,none
 0001213900-26-131836,1,2026-12-22,1901215,BRENX LTD.,BRNX,2097892,Brenmiller Nir,Director; Officer (Chief Executive Officer),2026-12-22,4171.0,0.7195,3001.03,D,Ordinary Shares,none
@@ -4615,15 +4657,20 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001213900-26-132515,2,2026-12-23,2049733,Blackstone Private Real Estate Credit & Income Fund,NONE,1404077,Blackstone Holdings IV L.P.,10% owner,2026-12-22,164996.411,26.17,4317956.08,I,Common Shares of Beneficial Interest,none
 0001213900-26-132534,1,2026-12-23,2049733,Blackstone Private Real Estate Credit & Income Fund,NONE,2032432,Blackstone Private Multi-Asset Credit & Income Fund,10% owner,2026-12-22,95529.232,26.17,2500000.0,I,Common Shares of Beneficial Interest,none
 0001213900-26-132534,2,2026-12-23,2049733,Blackstone Private Real Estate Credit & Income Fund,NONE,2032432,Blackstone Private Multi-Asset Credit & Income Fund,10% owner,2026-12-22,164996.411,26.17,4317956.08,I,Common Shares of Beneficial Interest,none
+0001213900-26-132713,1,2026-12-28,1676163,"SS Innovations International, Inc.",SSII,2035070,Adams Timothy P.,Director,2026-12-22,1885.0,1.25,2356.25,D,"Common Stock, $0.0001 par value",none
 0001339396-26-000106,1,2026-12-23,1323468,GLOBAL PARTNERS LP,GLP,1339396,Global GP LLC,Other,2026-12-22,2416.0,43.68,105530.88,D,Common units representing limited partner interests,none
 0001373604-26-000095,2,2026-12-23,1815776,"LENZ Therapeutics, Inc.",LENZ,1373603,Leonard Braden Michael,10% owner,2026-12-22,1040.0,2.7,2808.0,I,Common Stock,none
 0001398344-26-022224,2,2026-12-23,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-22,75000.0,11.5869,869017.5,I,Common Shares of Beneficial Interest,none
 0001437749-26-040573,1,2026-12-22,1006830,CONSUMERS BANCORP INC /OH/,CBKM,1401124,Lober Ralph J II,Director; Officer (CEO & President),2026-12-22,75.0,31.65,2373.75,D,Common Stock,plan purchase
 0001437749-26-040605,1,2026-12-22,744825,AMERICAN SHARED HOSPITAL SERVICES,AMS,1609957,Tagawa Craig Kenji,Officer (President and Interim CEO),2026-12-22,10000.0,1.08,10800.0,D,"Common Stock, No Par Value",none
 0001437749-26-040617,3,2026-12-22,744825,AMERICAN SHARED HOSPITAL SERVICES,AMS,1609580,Stachowiak Raymond C,Director; Officer (Executive Chairman); 10% owner,2026-12-22,1613.0,1.05,1693.65,I,"Common Stock, No Par Value",none
+0001437749-26-040764,1,2026-12-28,1755755,"VINEBROOK HOMES TRUST, INC.",NA,2034963,Richards Paul,Officer (See Remarks),2026-12-22,22536.0,17.75,400014.0,D,6.50% Series A Cumulative Redeemable Preferred Stock,not common stock
+0001437749-26-040765,1,2026-12-28,1755755,"VINEBROOK HOMES TRUST, INC.",NA,1636187,McGraner Matt,Officer (See Remarks),2026-12-22,14085.0,17.75,250008.75,D,6.50% Series A Cumulative Redeemable Preferred Stock,not common stock
 0001482541-26-000105,1,2026-12-22,1482541,BNB Standard Corp,BNC,1555327,Scaramucci Anthony,Director,2026-12-22,36630.0,2.7293,99974.26,D,Common Stock,none
 0001493152-26-058023,1,2026-12-23,730349,TOFUTTI BRANDS INC,TOFB,1994334,A-6684 Ltd.,10% owner,2026-12-22,27000.0,0.23,6210.0,I,Common Stock,none
 0001493152-26-058218,2,2026-12-23,1156041,"ABUNDIA GLOBAL IMPACT GROUP, INC.",AGIG,2076180,Gillespie Edward Oliver,Director; Officer (Chief Executive Officer),2026-12-22,9600.0,0.648,6220.8,D,Common Stock,none
+0001493152-26-058366,4,2026-12-28,1986694,Bradbury Capital Inc.,BBCI,2159016,LOO SEE YUEN,Director; Officer (Chief Executive Officer); 10% owner,2026-12-22,20000.0,3.55,71000.0,I,Ordinary Shares,none
+0001493152-26-058847,1,2026-12-30,1156041,"ABUNDIA GLOBAL IMPACT GROUP, INC.",AGIG,2076180,Gillespie Edward Oliver,Director; Officer (Chief Executive Officer),2026-12-22,16963.0,0.55,9329.65,D,Common Stock,none
 0001510281-26-000570,1,2026-12-23,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-22,34963.0,19.86,694365.18,I,Common Stock,none
 0001510281-26-000571,1,2026-12-23,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-22,10268.0,9.9,101653.2,I,Common Stock,none
 0001628280-26-080993,1,2026-12-22,1909747,Jushi Holdings Inc.,JUSH,1455939,Cacioppo James,Director; Officer (Chief Executive Officer); 10% owner,2026-12-22,675800.0,0.26,175708.0,I,Common Stock,none
@@ -4631,25 +4678,269 @@ accession,line,filed,issuer_cik,issuer_name,ticker,owner_cik,owner_name,role,txn
 0001666120-26-000061,2,2026-12-23,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-22,6194.0,128.4821,795818.13,I,Class A Common Stock,none
 0001666120-26-000061,3,2026-12-23,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-22,800.0,129.4846,103587.68,I,Class A Common Stock,none
 0001709630-26-000007,1,2026-12-23,1207179,GOLAR LNG LTD,GLNG,1709630,Troim Tor Olav,Director,2026-12-22,100000.0,45.22,4522000.0,I,Common shares,none
+0001731122-26-001566,1,2026-12-28,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-22,61000.0,0.6787,41400.7,I,"Common Stock, par value $0.001 per share",none
+0001753926-26-002502,2,2026-12-28,1266806,"Vivani Medical, Inc.",VANI,1624919,Williams Gregg,Director; 10% owner,2026-12-22,2720.0,1.38,3753.6,I,Common Stock,none
 0001853943-26-000010,1,2026-12-22,1495320,"Vera Bradley, Inc.",VRA,1853943,Brockman Ivan,Director,2026-12-22,1630.0,5.205,8484.15,I,Common Shares,none
 0001853943-26-000010,2,2026-12-22,1495320,"Vera Bradley, Inc.",VRA,1853943,Brockman Ivan,Director,2026-12-22,8370.0,5.219,43683.03,I,Common Shares,none
 0001917783-26-000009,1,2026-12-22,2009312,Powerus Corp,PUSA,1917783,Fox Andrew Scott,Director; Officer (CHIEF EXECUTIVE OFFICER); 10% owner,2026-12-22,2500.0,2.15,5375.0,D,Common Stock,none
+0002029760-26-000012,1,2026-12-30,1659494,51Talk Online Education Group,COE,2029760,Huang Jack Jiajia,Director; Officer (Chief Executive Officer); 10% owner,2026-12-22,4560.0,9.56,43593.6,I,"Class A Ordinary Share, par value US$0.0001",none
+0002073679-26-000186,1,2026-12-28,318306,ABEONA THERAPEUTICS INC.,ABEO,1937147,"Funicular Funds, LP",10% owner,2026-12-22,49234.0,2.5396,125034.67,D,"Common Stock, par value $0.01",none
+0002112895-26-000007,1,2026-12-28,1857475,Dole plc,DOLE,2112895,Devine Jacinta Frances,Director; Officer (Chief Financial Officer),2026-12-22,947.2716,13.4069,12699.98,I,Ordinary Shares,none
+0002112899-26-000006,1,2026-12-28,1857475,Dole plc,DOLE,2112899,Byrne Rory Patrick,Director; Officer (Chief Executive Officer),2026-12-22,895.0599,13.4069,11999.98,I,Ordinary Shares,none
+0002112900-26-000008,1,2026-12-28,1857475,Dole plc,DOLE,2112900,McCann Carl Patrick,Director; Officer (Executive Chairman),2026-12-22,947.2716,13.4069,12699.98,I,Ordinary Shares,none
+0002116299-26-000002,1,2026-12-28,2025416,OBOOK HOLDINGS INC.,OWLS,2116299,YU CHIH CHANG,Director,2026-12-22,1000.0,0.52,520.0,D,Class A Common Shares,none
 0002117342-26-000004,1,2026-12-23,1207179,GOLAR LNG LTD,GLNG,2117342,Staubo Karl Fredrik,Officer (Chief Executive Officer),2026-12-22,15000.0,45.0,675000.0,D,Common shares,none
 0002119764-26-000071,1,2026-12-22,1499849,BrasilAgro - Brazilian Agricultural Real Estate Co,LND,2119764,Elsztain Alejandro Gustavo,Director,2026-12-22,15189.0,2.8257,42919.56,D,American Depositary Receipts (ADR),none
 0002162082-26-000010,3,2026-12-23,1089872,"GAIA, INC",GAIA,2162082,"Carson, LLC",10% owner,2026-12-22,72905.0,1.2497,91109.38,D,Class A Common Stock,none
 0002162082-26-000010,4,2026-12-23,1089872,"GAIA, INC",GAIA,2162082,"Carson, LLC",10% owner,2026-12-22,72905.0,1.2497,91109.38,I,Class A Common Stock,none
+0000874238-26-000130,1,2026-12-30,874238,"STERLING INFRASTRUCTURE, INC.",STRL,1451048,ROSE B ANDREW,Director,2026-12-23,1000.0,296.6068,296606.8,D,Common Stock,none
+0000902664-26-004993,2,2026-12-28,1839530,"XBP Global Holdings, Inc.",XBP,1312908,"Gates Capital Management, Inc.",10% owner,2026-12-23,20927.0,2.8976,60638.08,I,Common Stock,none
+0000921895-26-003399,2,2026-12-28,1482541,BNB Standard Corp,BNC,2098271,YZILabs Management Ltd.,10% owner,2026-12-23,215043.0,2.7693,595518.58,D,"Common Stock, par value $0.00001 per share",none
+0000947871-26-001134,3,2026-12-28,1336917,"Under Armour, Inc.",UA,938869,WATSA V PREM ET AL,10% owner,2026-12-23,4000000.0,4.25,17000000.0,I,Class A Common Shares,none
+0001013594-26-001293,1,2026-12-28,1549966,Silvercrest Asset Management Group Inc.,SAMG,938552,Equinox Partners Investment Management LLC,10% owner,2026-12-23,519.0,10.0,5190.0,I,"Class A Common Stock, $0.01 par value per share",none
+0001046179-26-000886,1,2026-12-28,1046179,TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD,TSM,2114024,Yuan Lipen,Officer (VP),2026-12-23,1000.0,64.46,64460.0,D,Common Shares (2330.TW),none
+0001104659-26-141053,1,2026-12-28,2055592,"Gemini Space Station, Inc.",GEMI,2085726,"Winklevoss Capital Fund, LLC",Director; 10% owner,2026-12-23,1183462.0,1.25,1479327.5,D,Class A Common Stock,none
+0001104659-26-142036,6,2026-12-31,1884046,Spark I Acquisition Corp,SPKLU,1988480,Rhee James,Director; Officer (Director; CEO),2026-12-23,500.0,11.98,5990.0,D,Class A Ordinary Shares,none
 0001140361-26-049487,3,2026-12-23,718332,"RAVE RESTAURANT GROUP, INC.",RAVE,2016566,Rooney Jay,Officer (Interim President and CFO),2026-12-23,20000.0,2.25,45000.0,D,Common Stock,none
+0001140361-26-049789,1,2026-12-29,2092592,Evernorth Holdings Inc.,XRPN,2107413,"SBI Holdings USA, Inc.",10% owner,2026-12-23,37112.0,7.446,276335.95,D,Class A Common Stock,none
+0001140361-26-049789,2,2026-12-29,2092592,Evernorth Holdings Inc.,XRPN,2107413,"SBI Holdings USA, Inc.",10% owner,2026-12-23,37112.0,7.446,276335.95,I,Class A Common Stock,none
+0001166573-26-000011,1,2026-12-28,1589061,"Gyrodyne, LLC",GYRO,1166573,TOWERVIEW LLC,10% owner,2026-12-23,1000.0,4.25,4250.0,D,Common Shares,none
+0001178913-26-005880,1,2026-12-28,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-23,1800.0,5.206,9370.8,I,Ordinary Shares,none
 0001193125-26-508951,2,2026-12-23,1802883,"Agora, Inc.",API,1843236,Zhao Bin,Director; Officer (Chief Executive Officer),2026-12-23,9850.0,4.0622,40012.67,I,ADS,none
+0001193125-26-509106,1,2026-12-28,1819580,Yatsen Holding Ltd,YSG,1501343,Yang Donghao,Director; Officer (Chief Financial Officer),2026-12-23,706640.0,0.1256,88753.98,D,Class A ordinary shares,none
+0001193125-26-509112,2,2026-12-28,1713334,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,MSC,1958709,HO LAWRENCE YAU LUNG,Director,2026-12-23,9444.0,0.2475,2337.39,I,Class A Ordinary shares,none
+0001193125-26-510786,2,2026-12-28,1708259,LexinFintech Holdings Ltd.,LX,1730801,Xiao Wenjie,Director; Officer (Chief Executive Officer),2026-12-23,73449.0,1.091,80132.86,I,American depositary shares,none
+0001193125-26-510972,1,2026-12-28,1261654,UNIVERSAL TECHNICAL INSTITUTE INC,UTI,1409751,"Coliseum Capital Management, LLC",Director,2026-12-23,187125.0,26.3593,4932484.01,I,"Common Stock, $0.0001 par value (""Common Stock"")",none
+0001202557-26-000016,2,2026-12-28,1510964,"CV Sciences, Inc.",CVSI,1202557,CHEEVER CHARLIE E III,10% owner,2026-12-23,164100.0,0.01,1641.0,D,Common,none
 0001213900-26-132289,1,2026-12-23,1901215,BRENX LTD.,BRNX,2117759,Sasson Avi,Officer (Chief Operations Officer),2026-12-23,3529.0,0.84,2964.36,D,Ordinary Shares,none
 0001213900-26-132290,1,2026-12-23,1901215,BRENX LTD.,BRNX,2097861,Brenmiller Doron,Director; Officer (Chief Business Officer),2026-12-23,3554.0,0.82,2914.28,D,Ordinary Shares,none
 0001213900-26-132291,1,2026-12-23,1901215,BRENX LTD.,BRNX,2097892,Brenmiller Nir,Director; Officer (Chief Executive Officer),2026-12-23,1876.0,0.81,1519.56,D,Ordinary Shares,none
 0001213900-26-132293,1,2026-12-23,1901215,BRENX LTD.,BRNX,2113833,Zimmerman Ofir,Officer (Chief Financial Officer),2026-12-23,2000.0,0.8346,1669.2,D,Ordinary Shares,none
+0001213900-26-132926,1,2026-12-28,1901215,BRENX LTD.,BRNX,2097892,Brenmiller Nir,Director; Officer (Chief Executive Officer),2026-12-23,2851.0,0.7734,2204.96,D,Ordinary Shares,none
+0001214659-26-015849,1,2026-12-28,102109,"DeFi Capital Markets, Inc.",DCM,1212502,AULT MILTON C III,Director; 10% owner,2026-12-23,100.0,4.1972,419.72,D,Common Stock,none
+0001214659-26-015849,2,2026-12-28,102109,"DeFi Capital Markets, Inc.",DCM,1212502,AULT MILTON C III,Director; 10% owner,2026-12-23,1000.0,4.3026,4302.6,I,Common Stock,none
 0001398344-26-022224,3,2026-12-23,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-23,65000.0,11.5067,747935.5,I,Common Shares of Beneficial Interest,none
 0001437749-26-040668,1,2026-12-23,1006830,CONSUMERS BANCORP INC /OH/,CBKM,1401124,Lober Ralph J II,Director; Officer (CEO & President),2026-12-23,500.0,31.66,15830.0,D,Common Stock,plan purchase
 0001437749-26-040673,1,2026-12-23,1006830,CONSUMERS BANCORP INC /OH/,CBKM,1709425,Mikes Suzanne N,"Officer (EVP, Chief Credit Officer)",2026-12-23,83.0,31.68,2629.44,D,Common Stock,plan purchase
+0001477932-26-007731,1,2026-12-28,1187953,"CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",CELZ,1674492,Warbington Timothy,Director; Officer (President & CEO); 10% owner,2026-12-23,4000.0,0.4799,1919.6,D,Common Stock,none
+0001493152-26-058366,5,2026-12-28,1986694,Bradbury Capital Inc.,BBCI,2159016,LOO SEE YUEN,Director; Officer (Chief Executive Officer); 10% owner,2026-12-23,20676.0,3.96,81876.96,I,Ordinary Shares,none
+0001493152-26-058465,1,2026-12-28,1532619,Power REIT,PW,1479527,Lesser David H,"Director; Officer (CEO, CFO, Secretary, Treasurer)",2026-12-23,1198.0,5.349,6408.1,D,7.75% Series A Cumulative Redeemable Perpetual Preferred,not common stock
+0001493152-26-058526,1,2026-12-28,1855485,"Calidi Biotherapeutics, Inc.",CLDI,1991668,Leftwich Scott,Director,2026-12-23,526316.0,0.95,500000.2,D,Common Stock,private placement; from the issuer
+0001493152-26-058528,1,2026-12-28,1855485,"Calidi Biotherapeutics, Inc.",CLDI,1339484,Poma Eric E,Officer (Chief Executive Officer),2026-12-23,157895.0,0.95,150000.25,D,Common Stock,private placement; from the issuer
+0001493152-26-058530,1,2026-12-28,1855485,"Calidi Biotherapeutics, Inc.",CLDI,1420987,Schoeneck James A,Director,2026-12-23,315789.0,0.95,299999.55,I,Common Stock,private placement; from the issuer
+0001510281-26-000572,1,2026-12-28,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-23,5921.0,20.02,118538.42,I,Common Stock,none
+0001510281-26-000573,1,2026-12-28,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-23,602.0,10.03,6038.06,I,Common Stock,none
 0001628280-26-081151,1,2026-12-23,1701758,Lovesac Co,LOVE,2084751,Boehme Alan,Director,2026-12-23,4000.0,6.16,24640.0,D,"Common Stock, par value $0.00001",none
 0001628280-26-081191,1,2026-12-23,1909747,Jushi Holdings Inc.,JUSH,1455939,Cacioppo James,Director; Officer (Chief Executive Officer); 10% owner,2026-12-23,500000.0,0.246,123000.0,I,Common Stock,none
+0001651747-26-000005,1,2026-12-29,1170299,PIMCO MUNICIPAL INCOME FUND II,PML,1651747,HAMMER DAVID S,Other,2026-12-23,50000.0,6.376,318800.0,D,Common Shares,none
+0001651747-26-000007,1,2026-12-29,1140411,PIMCO CALIFORNIA MUNICIPAL INCOME FUND,PCQ,1651747,HAMMER DAVID S,Other,2026-12-23,25000.0,7.638,190950.0,D,Common Shares,none
 0001654954-26-010815,1,2026-12-23,718413,COMMUNITY BANCORP /VT,CMTV,1834035,Baker Bruce D,Director,2026-12-23,100.0,46.85,4685.0,D,Community Bancorp. Common Stock,none
 0001654954-26-010815,2,2026-12-23,718413,COMMUNITY BANCORP /VT,CMTV,1834035,Baker Bruce D,Director,2026-12-23,130.0,47.0,6110.0,D,Community Bancorp. Common Stock,none
+0001666120-26-000062,1,2026-12-28,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-23,1500.0,126.628,189942.0,I,Class A Common Stock,none
+0001666120-26-000062,2,2026-12-28,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-23,5157.0,125.8073,648788.25,I,Class A Common Stock,none
+0001666120-26-000062,3,2026-12-28,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-23,6743.0,125.0414,843154.16,I,Class A Common Stock,none
+0001731122-26-001566,2,2026-12-28,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-23,1898.0,0.7267,1379.28,I,Common Stock,none
+0002029760-26-000012,2,2026-12-30,1659494,51Talk Online Education Group,COE,2029760,Huang Jack Jiajia,Director; Officer (Chief Executive Officer); 10% owner,2026-12-23,9180.0,9.39,86200.2,I,"Class A Ordinary Share, par value US$0.0001",none
+0002073679-26-000186,2,2026-12-28,318306,ABEONA THERAPEUTICS INC.,ABEO,1937147,"Funicular Funds, LP",10% owner,2026-12-23,15279.0,2.5468,38912.56,D,"Common Stock, par value $0.01",none
+0002109337-26-000026,1,2026-12-28,2025416,OBOOK HOLDINGS INC.,OWLS,2109337,WANG CHUN KAI,Director; Officer (Chief Executive Officer),2026-12-23,5387.0,0.4891,2634.78,D,Class A Common Shares,none
+0002116299-26-000002,2,2026-12-28,2025416,OBOOK HOLDINGS INC.,OWLS,2116299,YU CHIH CHANG,Director,2026-12-23,7500.0,0.4903,3677.25,D,Class A Common Shares,none
 0002119764-26-000073,1,2026-12-23,1499849,BrasilAgro - Brazilian Agricultural Real Estate Co,LND,2119764,Elsztain Alejandro Gustavo,Director,2026-12-23,13381.0,2.8246,37795.97,D,American Depositary Receipts (ADR),none
 0000912282-26-001553,3,2026-11-25,1218683,"Big Digital Energy, Inc.",BGDE,2101945,"Endeavor Blockchain, LLC",10% owner; Other,2026-12-24,5000.0,2.01,10050.0,D,,
+0000921895-26-003407,1,2026-12-29,1045942,"Track Group, Inc.",TRCK,1461945,"JCP Investment Management, LLC",10% owner,2026-12-24,22800.0,0.4386,10000.08,I,"Common Stock, par value $0.0001 per share",none
+0000947871-26-001134,4,2026-12-28,1336917,"Under Armour, Inc.",UA,938869,WATSA V PREM ET AL,10% owner,2026-12-24,1500000.0,4.2,6300000.0,I,Class C Common Shares,none
+0001072613-26-000976,3,2026-12-29,887396,EMPIRE PETROLEUM CORP,EP,1670677,Mulacek Phil E,Director; 10% owner,2026-12-24,3408.0,3.029,10322.83,I,Common Stock,none
+0001166573-26-000011,2,2026-12-28,1589061,"Gyrodyne, LLC",GYRO,1166573,TOWERVIEW LLC,10% owner,2026-12-24,215.0,4.15,892.25,D,Common Shares,none
+0001174567-26-000008,1,2026-12-28,946563,RETRACTABLE TECHNOLOGIES INC,RVP,1174567,SHAW THOMAS J,Director; Officer (PRESIDENT AND CEO); 10% owner,2026-12-24,5000.0,0.62,3100.0,D,Common Stock,none
+0001178913-26-005880,2,2026-12-28,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-24,63.0,5.27,332.01,I,Ordinary Shares,none
+0001193125-26-509106,2,2026-12-28,1819580,Yatsen Holding Ltd,YSG,1501343,Yang Donghao,Director; Officer (Chief Financial Officer),2026-12-24,353320.0,0.1252,44235.66,D,Class A ordinary shares,none
+0001193125-26-510972,2,2026-12-28,1261654,UNIVERSAL TECHNICAL INSTITUTE INC,UTI,1409751,"Coliseum Capital Management, LLC",Director,2026-12-24,248390.0,26.4654,6573740.71,I,Common Stock,none
+0001193125-26-511001,1,2026-12-28,1802883,"Agora, Inc.",API,1843236,Zhao Bin,Director; Officer (Chief Executive Officer),2026-12-24,18484.0,3.9625,73242.85,I,ADS,none
+0001193125-26-515352,1,2026-12-30,1708259,LexinFintech Holdings Ltd.,LX,1730801,Xiao Wenjie,Director; Officer (Chief Executive Officer),2026-12-24,60656.0,1.048,63567.49,I,American depositary shares,none
+0001213900-26-132925,1,2026-12-28,1901215,BRENX LTD.,BRNX,2113833,Zimmerman Ofir,Officer (Chief Financial Officer),2026-12-24,1000.0,0.76,760.0,D,Ordinary Shares,none
+0001213900-26-132926,2,2026-12-28,1901215,BRENX LTD.,BRNX,2097892,Brenmiller Nir,Director; Officer (Chief Executive Officer),2026-12-24,586.0,0.77,451.22,D,Ordinary Shares,none
+0001213900-26-132927,1,2026-12-28,1901215,BRENX LTD.,BRNX,2097861,Brenmiller Doron,Director; Officer (Chief Business Officer),2026-12-24,2317.0,0.77,1784.09,D,Ordinary Shares,none
+0001213900-26-133103,1,2026-12-28,2088375,Turbogen Ltd.,TRBG,2122660,Friedman Dov,Director; Officer (Chief Strategic & BD Officer),2026-12-24,3000.0,2.94,8820.0,I,Ordinary Shares,none
+0001213900-26-133104,1,2026-12-28,2088375,Turbogen Ltd.,TRBG,2122665,Ari Izhak Natan Even,Director,2026-12-24,3000.0,2.94,8820.0,I,Ordinary Shares,none
+0001213900-26-133349,1,2026-12-29,2029138,SAGTEC GLOBAL Ltd,SAGT,2070001,Ng Chen Lok,Director; Officer (Chief Executive Officer); 10% owner,2026-12-24,3850000.0,1.5,5775000.0,D,Class A Ordinary Shares,none
+0001214659-26-015849,3,2026-12-28,102109,"DeFi Capital Markets, Inc.",DCM,1212502,AULT MILTON C III,Director; 10% owner,2026-12-24,2000.0,4.1229,8245.8,I,Common Stock,none
+0001231919-26-001797,1,2026-12-29,2044950,"Bambusa Therapeutics, Inc.",BBTX,1346824,"RA CAPITAL MANAGEMENT, L.P.",Director; 10% owner,2026-12-24,12195.0,14.88,181461.6,I,Common Stock,none
+0001376339-26-000101,1,2026-12-29,1376339,"MIMEDX GROUP, INC.",MDXG,1456817,Capper Joseph H,Director; Officer (Chief Executive Officer),2026-12-24,286500.0,3.3451,958371.15,D,Common Stock,none
+0001398344-26-022295,1,2026-12-28,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-24,30000.0,11.5082,345246.0,I,Common Shares of Beneficial Interest,none
+0001477932-26-007731,2,2026-12-28,1187953,"CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",CELZ,1674492,Warbington Timothy,Director; Officer (President & CEO); 10% owner,2026-12-24,4000.0,0.4714,1885.6,D,Common Stock,none
+0001477932-26-007731,3,2026-12-28,1187953,"CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",CELZ,1674492,Warbington Timothy,Director; Officer (President & CEO); 10% owner,2026-12-24,4000.0,0.4871,1948.4,D,Common Stock,none
+0001493152-26-058366,6,2026-12-28,1986694,Bradbury Capital Inc.,BBCI,2159016,LOO SEE YUEN,Director; Officer (Chief Executive Officer); 10% owner,2026-12-24,15000.0,3.83,57450.0,I,Ordinary Shares,none
+0001493152-26-058465,2,2026-12-28,1532619,Power REIT,PW,1479527,Lesser David H,"Director; Officer (CEO, CFO, Secretary, Treasurer)",2026-12-24,96.0,5.25,504.0,D,7.75% Series A Cumulative Redeemable Perpetual Preferred,not common stock
+0001493152-26-058542,1,2026-12-28,2023796,Fitness Champs Holdings Ltd,FCHL,2097121,Lee Joyce Jue Hui,Director; Officer (CEO & Director); 10% owner,2026-12-24,15979.0,0.6763,10806.6,D,Class A ordinary shares,none
+0001493152-26-058638,1,2026-12-29,2023796,Fitness Champs Holdings Ltd,FCHL,2097121,Lee Joyce Jue Hui,Director; Officer (CEO & Director); 10% owner,2026-12-24,5500.0,0.7143,3928.65,D,Class A ordinary shares,none
+0001510281-26-000572,2,2026-12-28,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-24,1051.0,20.0,21020.0,I,Common Stock,none
+0001545879-26-000010,1,2026-12-28,2036272,TCW Private Asset Income Fund,TPYTX,1545879,Tarica Andrew,Director,2026-12-24,1170.46,9.9,11587.55,D,Common Stock,none
+0001628280-26-081305,1,2026-12-28,1514281,"TPG Mortgage Investment Trust, Inc.",MITT,1858499,Smith Nicholas P,Director; Officer (Chief Investment Officer),2026-12-24,183000.0,4.332,792756.0,D,Common Stock,none
+0001628280-26-081399,1,2026-12-29,1434728,"Global Water Resources, Inc.",GWRS,1696663,Cohn Andrew M.,Director,2026-12-24,499.0,6.48,3233.52,D,Common Stock,none
+0001666120-26-000063,1,2026-12-28,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-24,95.0,129.65,12316.75,I,Class A Common Stock,none
+0001666120-26-000063,2,2026-12-28,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-24,8487.0,128.1992,1088026.61,I,Class A Common Stock,none
+0001666120-26-000063,3,2026-12-28,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-24,4818.0,128.7706,620416.75,I,Class A Common Stock,none
+0001667409-26-000004,10,2026-12-28,750558,QNB CORP.,QNBC,1667409,Cattie Christopher T,Officer (President),2026-12-24,42.7203,41.43,1769.9,D,Common Stock,plan purchase
+0001731122-26-001566,3,2026-12-28,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-24,15300.0,0.7181,10986.93,I,Common Stock,none
+0001753926-26-002502,3,2026-12-28,1266806,"Vivani Medical, Inc.",VANI,1624919,Williams Gregg,Director; 10% owner,2026-12-24,12191.0,1.37,16701.67,I,Common Stock,none
+0001803506-26-000004,1,2026-12-28,2036272,TCW Private Asset Income Fund,TPYTX,1803506,Swell Michael,Director,2026-12-24,1346.59,9.9,13331.24,D,Common Stock,none
+0001814053-26-000004,1,2026-12-29,750558,QNB CORP.,QNBC,1814053,Bimes Randy S.,Director,2026-12-24,241.371,41.43,10000.0,D,Common Stock,plan purchase
+0002073679-26-000186,3,2026-12-28,318306,ABEONA THERAPEUTICS INC.,ABEO,1937147,"Funicular Funds, LP",10% owner,2026-12-24,2600.0,2.5888,6730.88,D,"Common Stock, par value $0.01",none
+0002109337-26-000027,1,2026-12-29,2025416,OBOOK HOLDINGS INC.,OWLS,2109337,WANG CHUN KAI,Director; Officer (Chief Executive Officer),2026-12-24,2400.0,0.4856,1165.44,D,Class A Common Shares,none
+0000921895-26-003407,2,2026-12-29,1045942,"Track Group, Inc.",TRCK,1461945,"JCP Investment Management, LLC",10% owner,2026-12-28,2000.0,0.5,1000.0,I,"Common Stock, par value $0.0001 per share",none
+0001079973-26-001660,1,2026-12-28,1282224,"Dolphin Entertainment, Inc.",DLPN,1520776,O'Dowd William IV,Director; Officer (Chief Executive Officer); 10% owner,2026-12-28,5730.0,0.871,4990.83,D,Common Stock,none
+0001104659-26-141426,1,2026-12-29,1624326,PAVmed Inc.,PAVM,1965743,"Tasso Partners, LLC",10% owner,2026-12-28,1025000.0,0.99,1014750.0,D,Common Stock,none
+0001104659-26-141698,1,2026-12-30,319655,SAN JUAN BASIN ROYALTY TRUST,SJT,1168602,OLIVER ERIC L,10% owner,2026-12-28,65382.0,4.91,321025.62,I,Units of Beneficial Interest,not common stock
+0001123292-26-001729,1,2026-12-30,1134115,INTERNATIONAL TOWER HILL MINES LTD,THM,2150768,Wiens David Victor,Director; Officer (Chief Executive Officer),2026-12-28,5082.0,1.16,5895.12,D,Common Stock,none
+0001140361-26-049789,3,2026-12-29,2092592,Evernorth Holdings Inc.,XRPN,2107413,"SBI Holdings USA, Inc.",10% owner,2026-12-28,131901.0,8.26,1089502.26,D,Class A Common Stock,none
+0001140361-26-049789,4,2026-12-29,2092592,Evernorth Holdings Inc.,XRPN,2107413,"SBI Holdings USA, Inc.",10% owner,2026-12-28,131901.0,8.26,1089502.26,I,Class A Common Stock,none
+0001178913-26-005933,1,2026-12-30,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-28,1300.0,5.442,7074.6,I,Ordinary Shares,none
+0001193125-26-510972,3,2026-12-28,1261654,UNIVERSAL TECHNICAL INSTITUTE INC,UTI,1409751,"Coliseum Capital Management, LLC",Director,2026-12-28,515098.0,26.67,13737663.66,I,Common Stock,none
+0001193125-26-511001,2,2026-12-28,1802883,"Agora, Inc.",API,1843236,Zhao Bin,Director; Officer (Chief Executive Officer),2026-12-28,14554.0,3.9291,57184.12,I,ADS,none
+0001193125-26-513912,1,2026-12-30,1713334,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,MSC,1958709,HO LAWRENCE YAU LUNG,Director,2026-12-28,9740.0,0.2657,2587.92,I,Class A Ordinary shares,none
+0001193125-26-513915,1,2026-12-30,1819580,Yatsen Holding Ltd,YSG,1501343,Yang Donghao,Director; Officer (Chief Financial Officer),2026-12-28,706640.0,0.125,88330.0,D,Class A ordinary shares,none
+0001193125-26-514068,6,2026-12-30,1821468,17 Education & Technology Group Inc.,YQ,1843196,Liu Chang,Director; Officer (Chief Executive Officer); 10% owner,2026-12-28,923.0,2.1892,2020.63,I,American depositary shares,none
+0001193125-26-514975,1,2026-12-30,1034665,"BLACKROCK MUNIHOLDINGS FUND, INC.",MHD,1137436,KALINOSKI MICHAEL,Other,2026-12-28,3000.0,10.0293,30087.9,D,Common Stock,none
+0001193125-26-515352,2,2026-12-30,1708259,LexinFintech Holdings Ltd.,LX,1730801,Xiao Wenjie,Director; Officer (Chief Executive Officer),2026-12-28,39714.0,0.955,37926.87,I,American depositary shares,none
+0001193125-26-515534,1,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-28,4258.0,151.8692,646659.05,I,Common Stock,none
+0001193125-26-515534,2,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-28,27631.0,152.0759,4202009.19,I,Common Stock,none
+0001193125-26-515534,3,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-28,5699.0,152.2122,867457.33,I,Common Stock,none
+0001193125-26-515534,4,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-28,3269.0,152.3148,497917.08,I,Common Stock,none
+0001193125-26-515534,5,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-28,50998.0,152.8184,7793432.76,I,Common Stock,none
+0001193805-26-001701,1,2026-12-31,1471727,SRX Global Inc.,SRXH,2172946,Bastola Nirmal,Other,2026-12-28,57040.0,0.3506,19998.22,D,"Common Stock, $0.001 par value share",none
+0001202557-26-000016,3,2026-12-28,1510964,"CV Sciences, Inc.",CVSI,1202557,CHEEVER CHARLIE E III,10% owner,2026-12-28,1595000.0,0.01,15950.0,D,Common,none
+0001214659-26-015849,4,2026-12-28,102109,"DeFi Capital Markets, Inc.",DCM,1212502,AULT MILTON C III,Director; 10% owner,2026-12-28,3780.0,4.2258,15973.52,I,Common Stock,none
+0001294280-26-000010,1,2026-12-29,723603,CULP INC,CULP,1294280,CULP ROBERT GEORGE IV,Director; Officer (President & CEO),2026-12-28,4417.0,4.17,18418.89,D,Common Stock,plan purchase
+0001398344-26-022410,1,2026-12-29,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-28,75000.0,11.6377,872827.5,I,Common Shares of Beneficial Interest,none
+0001434653-26-000010,1,2026-12-30,1030469,OFG BANCORP,OFG,1434653,Garcia Rodriguez Roberto,Director,2026-12-28,1842.0,43.2,79574.4,D,Common Stock,none
+0001435109-26-000182,1,2026-12-29,1777677,"Fundrise Real Estate Interval Fund, LLC",NONE,1867181,Staloch Alison,Officer (Treasurer),2026-12-28,41.9815,11.91,500.0,D,COMMON SHARES,none
+0001437749-26-040787,1,2026-12-28,1431567,Oak Valley Bancorp,OVLY,1538662,Leonard Daniel J,Director,2026-12-28,125.0,30.4,3800.0,D,Common Stock,none
+0001437749-26-040831,1,2026-12-29,926423,"MIND TECHNOLOGY, INC",MIND,1062154,BLUM PETER H,Director,2026-12-28,20000.0,3.8,76000.0,D,Common Stock,none
+0001445826-26-000025,1,2026-12-31,2020932,AgomAb Therapeutics NV,AGMB,1445826,Epstein David R,Director,2026-12-28,5000.0,5.1,25500.0,D,Common shares,none
+0001493152-26-058837,1,2026-12-30,1081745,"INTELLINETICS, INC.",INLX,1573636,SEID PAUL,Director,2026-12-28,10000.0,3.0,30000.0,D,Common Stock,none
+0001493152-26-058850,1,2026-12-30,1848416,Verano Holdings Corp.,VRNO,1935777,Archos George Peter,"Director; Officer (CEO, President)",2026-12-28,100000.0,1.75,175000.0,D,Common Stock,none
+0001493152-26-058921,1,2026-12-30,2040290,LOGPROSTYLE INC.,LGPS,2067675,Nozawa Yasuyuki,"Director; Officer (Rep. Director, President & CEO); 10% owner",2026-12-28,1000.0,0.56,560.0,I,"Common Shares, no par value",none
+0001493152-26-058921,2,2026-12-30,2040290,LOGPROSTYLE INC.,LGPS,2067675,Nozawa Yasuyuki,"Director; Officer (Rep. Director, President & CEO); 10% owner",2026-12-28,1000.0,0.55,550.0,I,"Common Shares, no par value",none
+0001510281-26-000575,1,2026-12-29,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-28,9565.0,20.14,192639.1,I,Common Stock,none
+0001510281-26-000576,1,2026-12-29,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-28,2885.0,10.06,29023.1,I,Common Stock,none
+0001554855-26-002537,1,2026-12-30,1266806,"Vivani Medical, Inc.",VANI,1624919,Williams Gregg,Director; 10% owner,2026-12-28,13394.0,1.3999,18750.26,I,Common Stock,none
+0001628280-26-081327,1,2026-12-28,1533615,Chiron Real Estate Inc.,XRN,1234375,HAWKINS PHILIP L,Director,2026-12-28,3000.0,37.9874,113962.2,D,Common Stock,none
+0001666120-26-000064,1,2026-12-29,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-28,6263.0,128.0595,802036.65,I,Class A Common Stock,none
+0001666120-26-000064,2,2026-12-29,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-28,5337.0,127.3838,679847.34,I,Class A Common Stock,none
+0001666120-26-000064,3,2026-12-29,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-28,1800.0,126.4231,227561.58,I,Class A Common Stock,none
+0001731122-26-001566,4,2026-12-28,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-28,5555.0,0.7088,3937.38,I,Common Stock,none
+0002011620-26-000008,1,2026-12-30,58361,"LEE ENTERPRISES, Inc",LEE,2011620,Quint Digital Ltd,10% owner,2026-12-28,5697.0,6.8049,38767.52,D,Common Stock,none
+0002073679-26-000186,4,2026-12-28,318306,ABEONA THERAPEUTICS INC.,ABEO,1937147,"Funicular Funds, LP",10% owner,2026-12-28,113573.0,2.5759,292552.69,D,"Common Stock, par value $0.01",none
+0002109337-26-000027,2,2026-12-29,2025416,OBOOK HOLDINGS INC.,OWLS,2109337,WANG CHUN KAI,Director; Officer (Chief Executive Officer),2026-12-28,701.0,0.4536,317.97,D,Class A Common Shares,none
+0000070858-26-000630,1,2026-12-31,1170299,PIMCO MUNICIPAL INCOME FUND II,PML,70858,BANK OF AMERICA CORP /DE/,10% owner,2026-12-29,2.0,6.42,12.84,I,Common Stock,none
+0000919574-26-008665,1,2026-12-31,1782223,"Pyxis Oncology, Inc.",PYXS,2039349,GordonMD Global Investments LP,10% owner,2026-12-29,95000.0,2.0969,199205.5,I,"Common Stock, par value $0.001 per share",none
+0000947871-26-001151,1,2026-12-31,1698514,National Energy Services Reunited Corp.,NESR,2107083,Al-Nowais Yousif Mohammed Ali Nasser,Director,2026-12-29,229975.0,21.7414,4999978.46,I,Ordinary Shares,none
+0001045463-26-000033,1,2026-12-30,1559053,PROTHENA CORP PUBLIC LTD CO,PRTA,1045463,SCULLY WILLIAM P,10% owner,2026-12-29,50000.0,7.4221,371105.0,D,"Ordinary Shares, par value $0.01 per share",none
+0001079973-26-001671,1,2026-12-31,888981,NOCOPI TECHNOLOGIES INC/MD/,NNUP,2075433,Westenburg Kevin Camerer,Director; Officer (President),2026-12-29,5000.0,2.1,10500.0,D,Common Stock,none
+0001104659-26-141698,2,2026-12-30,319655,SAN JUAN BASIN ROYALTY TRUST,SJT,1168602,OLIVER ERIC L,10% owner,2026-12-29,83906.0,4.96,416173.76,I,Units of Beneficial Interest,not common stock
+0001104659-26-141711,2,2026-12-30,2100848,Versa Bancorp,VRSA,2161473,Taylor David Roy,Director; Officer (See Remarks),2026-12-29,1000.0,27.95,27950.0,D,Common Stock,none
+0001104659-26-141976,1,2026-12-31,881787,CROSS TIMBERS ROYALTY TRUST,CRT,1168602,OLIVER ERIC L,10% owner,2026-12-29,15631.0,13.36,208830.16,I,Units of Beneficial Interest,not common stock
+0001123292-26-001731,1,2026-12-31,1134115,INTERNATIONAL TOWER HILL MINES LTD,THM,2150768,Wiens David Victor,Director; Officer (Chief Executive Officer),2026-12-29,10000.0,1.145,11450.0,D,Common Stock,none
+0001140361-26-049789,5,2026-12-29,2092592,Evernorth Holdings Inc.,XRPN,2107413,"SBI Holdings USA, Inc.",10% owner,2026-12-29,101109.0,7.79,787639.11,D,Class A Common Stock,none
+0001140361-26-049789,6,2026-12-29,2092592,Evernorth Holdings Inc.,XRPN,2107413,"SBI Holdings USA, Inc.",10% owner,2026-12-29,101109.0,7.79,787639.11,I,Class A Common Stock,none
+0001140361-26-050066,1,2026-12-31,2020354,West Bay BDC LLC,NONE,1441449,Qatar Investment Authority,10% owner,2026-12-29,1031181.792,17.4557,18000000.01,I,Limited Liability Company Units,not common stock
+0001178913-26-005933,2,2026-12-30,1024672,ELTEK LTD,ELTK,1970576,Nissan Yitzhak,Director,2026-12-29,1191.0,5.49,6538.59,I,Ordinary Shares,none
+0001193125-26-513912,2,2026-12-30,1713334,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,MSC,1958709,HO LAWRENCE YAU LUNG,Director,2026-12-29,9056.0,0.2589,2344.6,I,Class A Ordinary shares,none
+0001193125-26-513915,2,2026-12-30,1819580,Yatsen Holding Ltd,YSG,1501343,Yang Donghao,Director; Officer (Chief Financial Officer),2026-12-29,706640.0,0.1363,96315.03,D,Class A ordinary shares,none
+0001193125-26-515031,1,2026-12-30,2011498,AGL Private Credit Income Fund,NONE,1362558,Abu Dhabi Investment Authority,10% owner,2026-12-29,1633797.673,23.21,37920443.99,I,Common Shares of Beneficial Interest,none
+0001193125-26-515291,1,2026-12-30,2011498,AGL Private Credit Income Fund,NONE,2018376,Comer Wynne Richards,Director,2026-12-29,1633.78,23.21,37920.03,I,Common Shares of Beneficial Interest,none
+0001193125-26-515294,1,2026-12-30,2011498,AGL Private Credit Income Fund,NONE,1820157,Boswell Taylor,Director; Officer (Chief Executive Officer),2026-12-29,816.89,23.21,18960.02,I,Common Shares of Beneficial Interest,none
+0001193125-26-515351,1,2026-12-30,1930054,Blackstone Private Equity Strategies Fund L.P.,NONE,1939107,James Christopher J.,Director; Officer (Chairperson),2026-12-29,2146.988,41.6863,89499.99,D,Class I Limited Partnership Units,not common stock
+0001193125-26-515352,3,2026-12-30,1708259,LexinFintech Holdings Ltd.,LX,1730801,Xiao Wenjie,Director; Officer (Chief Executive Officer),2026-12-29,50000.0,0.965,48250.0,I,American depositary shares,none
+0001193125-26-515354,1,2026-12-30,1930054,Blackstone Private Equity Strategies Fund L.P.,NONE,1938674,Morrison Thomas M,Officer (President),2026-12-29,83.96,41.6863,3499.98,D,Class I Limited Partnership Units,not common stock
+0001193125-26-515355,1,2026-12-30,1930054,Blackstone Private Equity Strategies Fund L.P.,NONE,1408583,Solotar Joan,Director,2026-12-29,3430.384,41.6863,143000.02,D,Class I Limited Partnership Units,not common stock
+0001193125-26-515397,1,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,104818.0,8.54,895145.72,D,Common Stock,plan purchase
+0001193125-26-515397,2,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,7139.0,8.54,60967.06,I,Common Stock,plan purchase
+0001193125-26-515397,3,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,29453.0,8.54,251528.62,I,Common Stock,plan purchase
+0001193125-26-515397,4,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,136772.0,8.54,1168032.88,I,Common Stock,plan purchase
+0001193125-26-515397,5,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,25406.0,8.54,216967.24,I,Common Stock,plan purchase
+0001193125-26-515397,6,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,10971.0,8.54,93692.34,I,Common Stock,plan purchase
+0001193125-26-515397,7,2026-12-30,825202,SPROTT FOCUS TRUST INC.,FUND,1185838,GEORGE W WHITNEY,Director; 10% owner; Other,2026-12-29,248459.0,8.54,2121839.86,I,Common Stock,plan purchase
+0001193125-26-515534,6,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-29,2622.0,150.4858,394573.77,I,Common Stock,none
+0001193125-26-515534,7,2026-12-30,1815442,"Kymera Therapeutics, Inc.",KYMR,1263508,BAKER BROS. ADVISORS LP,Director; 10% owner,2026-12-29,36983.0,151.3618,5597813.45,I,Common Stock,none
+0001193125-26-515606,1,2026-12-30,1802883,"Agora, Inc.",API,1843236,Zhao Bin,Director; Officer (Chief Executive Officer),2026-12-29,19687.0,3.9166,77106.1,I,ADS,none
+0001193125-26-516358,3,2026-12-31,1720580,"Adicet Bio, Inc.",ACET,1340875,Schor Chen,Director; Officer (President & CEO),2026-12-29,450.0,1.5163,682.34,D,Common Stock,none
+0001199835-26-000447,1,2026-12-30,838875,WILLAMETTE VALLEY VINEYARDS INC,WVVI,2071307,Osborn Michael Jordan,Officer (Chief Executive Officer),2026-12-29,3000.0,1.775,5325.0,D,Common Stock,none
+0001202557-26-000017,1,2026-12-31,1510964,"CV Sciences, Inc.",CVSI,1202557,CHEEVER CHARLIE E III,10% owner,2026-12-29,540000.0,0.01,5400.0,D,Common,none
+0001213900-26-134637,1,2026-12-31,1676163,"SS Innovations International, Inc.",SSII,2035070,Adams Timothy P.,Director,2026-12-29,1291.0,1.25,1613.75,D,"Common Stock, $0.0001 par value",none
+0001231919-26-001797,2,2026-12-29,2044950,"Bambusa Therapeutics, Inc.",BBTX,1346824,"RA CAPITAL MANAGEMENT, L.P.",Director; 10% owner,2026-12-29,73902.0,14.81,1094488.62,I,Common Stock,none
+0001373604-26-000097,1,2026-12-31,1815776,"LENZ Therapeutics, Inc.",LENZ,1373603,Leonard Braden Michael,10% owner,2026-12-29,93645.0,2.7696,259359.19,I,Common Stock,none
+0001398344-26-022728,1,2026-12-31,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-29,75000.0,11.8591,889432.5,I,Common Shares of Beneficial Interest,none
+0001437749-26-040869,1,2026-12-30,919567,"RENN Fund, Inc.",RCG,1770906,Brennan Alice C,Director,2026-12-29,21.0,2.67,56.07,D,Common Stock,plan purchase
+0001437749-26-040878,1,2026-12-30,919567,"RENN Fund, Inc.",RCG,2026778,Allen Anita L,Director,2026-12-29,6.0,2.7,16.2,D,Common Stock,plan purchase
+0001437749-26-040899,1,2026-12-30,926423,"MIND TECHNOLOGY, INC",MIND,1062154,BLUM PETER H,Director,2026-12-29,8471.0,3.76,31850.96,D,Common Stock,none
+0001437749-26-040905,1,2026-12-30,919567,"RENN Fund, Inc.",RCG,1866235,Russell Grimaldi,Officer (CCO & Secretary),2026-12-29,3.0,2.65,7.95,D,Common Stock,plan purchase
+0001493152-26-058638,2,2026-12-29,2023796,Fitness Champs Holdings Ltd,FCHL,2097121,Lee Joyce Jue Hui,Director; Officer (CEO & Director); 10% owner,2026-12-29,10300.0,0.7561,7787.83,D,Class A ordinary shares,none
+0001493152-26-058753,1,2026-12-30,946644,AIM ImmunoTech Inc.,AIM,1450324,Equels Thomas K,Director; Officer (CEO & President),2026-12-29,50000.0,0.155,7750.0,D,Common Stock,none
+0001493152-26-058850,2,2026-12-30,1848416,Verano Holdings Corp.,VRNO,1935777,Archos George Peter,"Director; Officer (CEO, President)",2026-12-29,600000.0,1.85,1110000.0,D,Common Stock,none
+0001493152-26-058921,3,2026-12-30,2040290,LOGPROSTYLE INC.,LGPS,2067675,Nozawa Yasuyuki,"Director; Officer (Rep. Director, President & CEO); 10% owner",2026-12-29,1000.0,0.55,550.0,I,"Common Shares, no par value",none
+0001493152-26-058921,4,2026-12-30,2040290,LOGPROSTYLE INC.,LGPS,2067675,Nozawa Yasuyuki,"Director; Officer (Rep. Director, President & CEO); 10% owner",2026-12-29,1000.0,0.56,560.0,I,"Common Shares, no par value",none
+0001493152-26-059146,1,2026-12-31,771999,"DSS, INC.",DSS,1261725,Chan Heng Fai Ambrose,Director; 10% owner,2026-12-29,2300.0,0.2567,590.41,I,Common Stock,none
+0001510281-26-000577,1,2026-12-30,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-29,3866.0,20.11,77745.26,I,Common Stock,none
+0001510281-26-000578,1,2026-12-30,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-29,4054.0,10.1,40945.4,I,Common Stock,none
+0001554855-26-002537,2,2026-12-30,1266806,"Vivani Medical, Inc.",VANI,1624919,Williams Gregg,Director; 10% owner,2026-12-29,2319.0,1.45,3362.55,I,Common Stock,none
+0001601702-26-000001,1,2026-12-30,1554697,"PGIM Global High Yield Fund, Inc.",SDHY,1601702,Cignarella Robert,Other,2026-12-29,45000.0,14.8518,668331.0,D,PGIM SHORT DURATION HIGH YIELD OPPORTUNITIES FUND,none
+0001601702-26-000002,1,2026-12-30,1534880,"PGIM High Yield Bond Fund, Inc.",ISD,1601702,Cignarella Robert,Other,2026-12-29,8900.0,11.1736,99445.04,D,"PGIM High Yield Bond Fund, Inc.",none
+0001628280-26-081401,1,2026-12-29,935419,"RCI HOSPITALITY HOLDINGS, INC.",RICK,2100529,Molina Albert M.,Officer (Interim CFO),2026-12-29,400.0,21.5,8600.0,D,Common Stock,none
+0001628280-26-081421,1,2026-12-29,1514281,"TPG Mortgage Investment Trust, Inc.",MITT,1722685,Durkin Thomas,Director; Officer (CEO and President),2026-12-29,100000.0,4.48,448000.0,D,Common Stock,none
+0001628280-26-081470,1,2026-12-30,1411342,Ellington Financial Inc.,EFC,1474801,Penn Laurence,Director; Officer (CEO and President),2026-12-29,10000.0,11.5973,115973.0,D,Common Stock,none
+0001666120-26-000065,1,2026-12-30,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-29,5584.0,127.6522,712809.88,I,Class A Common Stock,none
+0001666120-26-000065,2,2026-12-30,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-29,1159.0,129.1012,149628.29,I,Class A Common Stock,none
+0001666120-26-000065,3,2026-12-30,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-29,6457.0,128.4304,829275.09,I,Class A Common Stock,none
+0001666120-26-000065,4,2026-12-30,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-29,200.0,130.1,26020.0,I,Class A Common Stock,none
+0001731122-26-001611,1,2026-12-31,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-29,6030.0,0.7461,4498.98,I,"Common Stock, par value $0.001 per share",none
+0001750240-26-000007,2,2026-12-31,23194,COMSTOCK RESOURCES INC,CRK,1750173,"Arkoma Drilling, L.P.",10% owner,2026-12-29,245098.0,10.2,2499999.6,D,Common Stock,none
+0001953760-26-000002,1,2026-12-30,1867714,Monachil Credit Income Fund,MONIX,1953760,Meli Ali,Director; Officer (President and CEO); 10% owner,2026-12-29,5500.0,10.05,55275.0,D,Class I Shares,none
+0002011620-26-000008,2,2026-12-30,58361,"LEE ENTERPRISES, Inc",LEE,2011620,Quint Digital Ltd,10% owner,2026-12-29,39480.0,7.8232,308859.94,D,Common Stock,none
+0002016863-26-000015,1,2026-12-29,1428205,"Armour Residential REIT, Inc.",ARR,2016863,Losyev Sergey,Officer (Co-Chief Investment Officer),2026-12-29,850.0,11.71,9953.5,D,Common Stock,plan purchase
+0002131351-26-000018,1,2026-12-29,1449349,VIVOS INC,RDGL,2131351,Weeks Brad Allan,Officer (President),2026-12-29,125000.0,0.04,5000.0,D,Common Stock,none
+0002162082-26-000012,1,2026-12-30,1089872,"GAIA, INC",GAIA,2162082,"Carson, LLC",10% owner,2026-12-29,17920.0,1.25,22400.0,D,Class A Common Stock,none
+0002162082-26-000012,2,2026-12-30,1089872,"GAIA, INC",GAIA,2162082,"Carson, LLC",10% owner,2026-12-29,17920.0,1.25,22400.0,I,Class A Common Stock,none
+0000040417-26-000064,1,2026-12-30,40417,GENERAL AMERICAN INVESTORS CO INC,GAM,1317435,Priest Jeffrey W,Officer (President & CEO),2026-12-30,500.0,54.965,27482.5,D,GAM,none
+0000070858-26-000629,1,2026-12-31,1178839,NEUBERGER MUNICIPAL FUND INC.,NBH,70858,BANK OF AMERICA CORP /DE/,10% owner,2026-12-30,3519.0,8.84,31107.96,I,Common Stock,none
+0000070858-26-000629,2,2026-12-31,1178839,NEUBERGER MUNICIPAL FUND INC.,NBH,70858,BANK OF AMERICA CORP /DE/,10% owner,2026-12-30,1.0,8.84,8.84,I,Common Stock,none
+0000070858-26-000629,3,2026-12-31,1178839,NEUBERGER MUNICIPAL FUND INC.,NBH,70858,BANK OF AMERICA CORP /DE/,10% owner,2026-12-30,1480.0,8.84,13083.2,I,Common Stock,none
+0000947871-26-001151,2,2026-12-31,1698514,National Energy Services Reunited Corp.,NESR,2107083,Al-Nowais Yousif Mohammed Ali Nasser,Director,2026-12-30,238478.0,21.4961,5126346.94,I,Ordinary Shares,none
+0001035422-26-000026,1,2026-12-30,1035422,"CTT PHARMACEUTICAL HOLDINGS, INC.",CTTH,1035422,"CTT PHARMACEUTICAL HOLDINGS, INC.",Director,2026-12-30,3000.0,0.095,285.0,D,CTTH,none
+0001079973-26-001671,2,2026-12-31,888981,NOCOPI TECHNOLOGIES INC/MD/,NNUP,2075433,Westenburg Kevin Camerer,Director; Officer (President),2026-12-30,4500.0,2.11,9495.0,D,Common Stock,none
+0001104659-26-141976,2,2026-12-31,881787,CROSS TIMBERS ROYALTY TRUST,CRT,1168602,OLIVER ERIC L,10% owner,2026-12-30,10100.0,13.76,138976.0,I,Units of Beneficial Interest,not common stock
+0001193125-26-515606,2,2026-12-30,1802883,"Agora, Inc.",API,1843236,Zhao Bin,Director; Officer (Chief Executive Officer),2026-12-30,19868.0,3.9457,78393.17,I,ADS,none
+0001193125-26-515831,2,2026-12-31,1821468,17 Education & Technology Group Inc.,YQ,1843196,Liu Chang,Director; Officer (Chief Executive Officer); 10% owner,2026-12-30,3847.0,2.1067,8104.47,I,American depositary shares,none
+0001199835-26-000447,2,2026-12-30,838875,WILLAMETTE VALLEY VINEYARDS INC,WVVI,2071307,Osborn Michael Jordan,Officer (Chief Executive Officer),2026-12-30,7000.0,1.7604,12322.8,D,Common Stock,none
+0001202557-26-000017,2,2026-12-31,1510964,"CV Sciences, Inc.",CVSI,1202557,CHEEVER CHARLIE E III,10% owner,2026-12-30,755000.0,0.01,7550.0,D,Common,none
+0001213900-26-134426,1,2026-12-31,1899005,Beamr Imaging Ltd.,BMR,1981861,Carmel Sharon,Director; Officer (Chief Executive Officer); 10% owner,2026-12-30,25000.0,0.7,17500.0,D,Ordinary Shares,none
+0001213900-26-134633,1,2026-12-31,1953021,Mega Matrix Inc,MPU,2090299,Demir Yaman,Director,2026-12-30,95000.0,1.21,114950.0,D,Class A Ordinary Shares,private placement
+0001231919-26-001805,1,2026-12-31,2044950,"Bambusa Therapeutics, Inc.",BBTX,1346824,"RA CAPITAL MANAGEMENT, L.P.",Director; 10% owner,2026-12-30,87103.0,14.79,1288253.37,I,Common Stock,none
+0001373604-26-000097,2,2026-12-31,1815776,"LENZ Therapeutics, Inc.",LENZ,1373603,Leonard Braden Michael,10% owner,2026-12-30,17000.0,2.678,45526.0,I,Common Stock,none
+0001398344-26-022728,2,2026-12-31,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-30,75000.0,11.8822,891165.0,I,Common Shares of Beneficial Interest,none
+0001400706-26-000013,1,2026-12-30,1944558,"Vitesse Energy, Inc.",VTS,1400706,Henderson James P,Officer (Chief Financial Officer),2026-12-30,10000.0,13.17,131700.0,D,Common Stock,none
+0001437749-26-040978,1,2026-12-31,926423,"MIND TECHNOLOGY, INC",MIND,1062154,BLUM PETER H,Director,2026-12-30,10000.0,3.51,35100.0,D,Common Stock,none
+0001510281-26-000579,1,2026-12-31,1391437,Gabelli Healthcare & WellnessRx Trust,GRX,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-30,1506.0,10.0,15060.0,I,Common Stock,none
+0001510281-26-000580,1,2026-12-31,65433,MEXICO FUND INC,MXF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-30,9318.0,20.06,186919.08,I,Common Stock,none
+0001510281-26-000581,1,2026-12-31,858706,NEW GERMANY FUND INC,GF,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-30,4246.0,10.09,42842.14,I,Common Stock,none
+0001510281-26-000582,1,2026-12-31,818972,"BNY MELLON STRATEGIC MUNICIPALS, INC.",LEO,1510281,"Saba Capital Management, L.P.",10% owner,2026-12-30,2998.0,5.56,16668.88,I,Common Stock,none
+0001628280-26-081463,1,2026-12-30,1715497,Borr Drilling Ltd,BORR,1709630,Troim Tor Olav,Director,2026-12-30,4000000.0,4.55,18200000.0,I,Common Shares,none
+0001666120-26-000066,1,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-30,2800.0,130.4871,365363.88,I,Class A Common Stock,none
+0001666120-26-000066,2,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-30,5737.0,128.3061,736092.1,I,Class A Common Stock,none
+0001666120-26-000066,3,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-30,1600.0,129.7556,207608.96,I,Class A Common Stock,none
+0001666120-26-000066,4,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-30,3263.0,127.4598,415901.33,I,Class A Common Stock,none
+0001731122-26-001611,2,2026-12-31,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-30,26185.0,0.6564,17187.83,I,Common Stock,none
+0001750240-26-000007,4,2026-12-31,23194,COMSTOCK RESOURCES INC,CRK,1750173,"Arkoma Drilling, L.P.",10% owner,2026-12-30,491159.0,10.18,4999998.62,D,Common Stock,none
+0002064118-26-000006,1,2026-12-31,902791,BARRETT BUSINESS SERVICES INC,BBSI,2064118,Finn Mark Steven,Director,2026-12-30,500.0,27.59,13795.0,D,Common Stock,none
+0002114106-26-000004,1,2026-12-31,2025416,OBOOK HOLDINGS INC.,OWLS,2114106,HSIEH CHUNG HAN,Director; Officer (Chief Technology Officer),2026-12-30,1000.0,0.5455,545.5,D,Class A Common Shares,none
+0001202557-26-000017,3,2026-12-31,1510964,"CV Sciences, Inc.",CVSI,1202557,CHEEVER CHARLIE E III,10% owner,2026-12-31,970000.0,0.01,9700.0,D,Common,none
+0001231919-26-001805,2,2026-12-31,2044950,"Bambusa Therapeutics, Inc.",BBTX,1346824,"RA CAPITAL MANAGEMENT, L.P.",Director; 10% owner,2026-12-31,24646.0,14.17,349233.82,I,Common Stock,none
+0001231919-26-001805,3,2026-12-31,2044950,"Bambusa Therapeutics, Inc.",BBTX,1346824,"RA CAPITAL MANAGEMENT, L.P.",Director; 10% owner,2026-12-31,15000.0,14.99,224850.0,I,Common Stock,none
+0001373604-26-000097,3,2026-12-31,1815776,"LENZ Therapeutics, Inc.",LENZ,1373603,Leonard Braden Michael,10% owner,2026-12-31,100746.0,2.6927,271278.75,I,Common Stock,none
+0001398344-26-022728,3,2026-12-31,1551047,Bluerock Private Real Estate Fund,BPRE,1111908,KAMFAR RAMIN,Director,2026-12-31,43000.0,11.6152,499453.6,I,Common Shares of Beneficial Interest,none
+0001666120-26-000067,1,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-31,6775.0,127.2613,862195.31,I,Class A Common Stock,none
+0001666120-26-000067,2,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-31,5075.0,126.5128,642052.46,I,Class A Common Stock,none
+0001666120-26-000067,3,2026-12-31,1650372,Atlassian Corp,TEAM,1666120,Cannon-Brookes Michael,"Director; Officer (CEO, Co-Founder); 10% owner",2026-12-31,1550.0,128.212,198728.6,I,Class A Common Stock,none
+0001731122-26-001611,3,2026-12-31,1680378,"SenesTech, Inc.",SNES,1273782,GLENBROOK CAPITAL MANAGEMENT,10% owner,2026-12-31,27206.0,0.7266,19767.88,I,Common Stock,none
+0001928835-26-000003,1,2026-12-31,737875,FIRST KEYSTONE CORP,FKYS,1928835,Jones Jack W.,Director; Officer (President & CEO),2026-12-31,500.0,18.78,9390.0,D,First Keystone Corporation common stock,none
+0002045513-26-000004,1,2026-12-31,1819559,Western Asset Diversified Income Fund (WDI),WDI,2045513,Sale Hillary A,Director,2026-12-31,280.0,10.635,2977.8,D,Common Stock,none
+0002064118-26-000006,2,2026-12-31,902791,BARRETT BUSINESS SERVICES INC,BBSI,2064118,Finn Mark Steven,Director,2026-12-31,500.0,27.25,13625.0,D,Common Stock,none
